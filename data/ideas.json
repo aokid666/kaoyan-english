@@ -1,7 +1,155 @@
 {
  "version": 1,
- "updated": "2026-11-28T12:52:16+08:00",
+ "updated": "2026-11-29T11:53:24+08:00",
  "days": [
+  {
+   "date": "2026-11-29",
+   "generated_at": "2026-11-29T11:53:24+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "金融素养教育的重要性",
+     "summary_zh": "英国小学生将学习金融素养和识别虚假信息，这是国家课程改革的一部分。",
+     "angles": [
+      "因为金融素养教育有助于学生未来经济独立，所以应将其纳入课程。",
+      "前提是教育部门能够提供有效的教学资源和指导。"
+     ],
+     "evidence": [
+      "2023"
+     ],
+     "keywords": [
+      "financial literacy",
+      "education reform",
+      "primary school",
+      "curriculum"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Pupils to learn financial literacy and how to spot misinformation",
+     "url": "https://www.bbc.co.uk/news/articles/cjr4gqwv21n3o?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 29 Nov 2026 00:28:45 GMT",
+     "collected_at": "2026-11-29 11:53"
+    },
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "恐怖主义受害者支持计划",
+     "summary_zh": "政府考虑为新恐怖主义受害者提供新的资金支持，包括新的赔偿计划。",
+     "angles": [
+      "因为恐怖主义受害者需要长期的支持和关怀，所以政府应提供持续的资金支持。",
+      "前提是赔偿计划能够覆盖受害者的实际需求。"
+     ],
+     "evidence": [
+      "2023"
+     ],
+     "keywords": [
+      "terrorism",
+      "victim support",
+      "government funding",
+      "compensation"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Ministers consider new funding to support terror victims",
+     "url": "https://www.bbc.co.uk/news/articles/cmrlgzx8dw3jo?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 29 Nov 2026 00:00:29 GMT",
+     "collected_at": "2026-11-29 11:53"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "避孕药使用的转变",
+     "summary_zh": "过去十年中，年轻女性使用避孕药的比例下降，原因复杂。",
+     "angles": [
+      "因为避孕药使用的变化可能反映了女性对健康和生活方式的新关注，所以需要进一步研究。",
+      "前提是公众对避孕药使用的认知需要更新。"
+     ],
+     "evidence": [
+      "over the past decade"
+     ],
+     "keywords": [
+      "contraception",
+      "women's health",
+      "lifestyle",
+      "social change"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
+     "url": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 29 Nov 2026 00:06:11 GMT",
+     "collected_at": "2026-11-29 11:53"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "医疗辅助犬的争议",
+     "summary_zh": "越来越多的人使用医疗辅助犬，但这也引发了紧张关系。",
+     "angles": [
+      "因为医疗辅助犬的使用需要严格的规范和监管，所以公众对此的关注是合理的。",
+      "前提是医疗辅助犬的认证和使用标准需要统一。"
+     ],
+     "evidence": [],
+     "keywords": [
+      "medical assistance dogs",
+      "public health",
+      "regulation",
+      "social tension"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "The backlash over 'fake' assistance dogs",
+     "url": "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 29 Nov 2026 00:42:38 GMT",
+     "collected_at": "2026-11-29 11:53"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "机器人外骨骼帮助儿童行走",
+     "summary_zh": "一个七岁男孩通过机器人外骨骼实现了首次行走，这令人惊叹。",
+     "angles": [
+      "因为科技的发展为残疾人士提供了新的希望，所以我们应该继续投资于科技创新。",
+      "前提是科技产品需要经过严格的测试和验证。"
+     ],
+     "evidence": [],
+     "keywords": [
+      "robotic exoskeleton",
+      "disabled children",
+      "technology innovation",
+      "health care"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Robotic exoskeleton helps boy, 7, take first steps",
+     "url": "https://www.bbc.co.uk/news/articles/c6m2517m8804o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 27 Nov 2026 12:09:27 GMT",
+     "collected_at": "2026-11-29 11:53"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "阅读障碍者职场挑战",
+     "summary_zh": "许多阅读障碍者表示，他们在职场上隐瞒自己的情况会损害自信心。",
+     "angles": [
+      "因为职场对阅读障碍者的理解和支持不足，所以他们在职场上面临挑战。",
+      "前提是职场环境需要更加包容和多元化。"
+     ],
+     "evidence": [],
+     "keywords": [
+      "dyslexia",
+      "workplace",
+      "confidence",
+      "diversity",
+      "support"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Why I don't always tell potential employers I'm dyslexic",
+     "url": "https://www.bbc.co.uk/news/articles/c6rmgjynynero?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 24 Nov 2026 00:00:47 GMT",
+     "collected_at": "2026-11-29 11:53"
+    }
+   ]
+  },
   {
    "date": "2026-11-28",
    "generated_at": "2026-11-28T12:52:16+08:00",
