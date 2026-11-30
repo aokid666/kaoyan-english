@@ -1,7 +1,143 @@
 {
  "version": 1,
- "updated": "2026-11-29T11:53:24+08:00",
+ "updated": "2026-11-30T12:26:07+08:00",
  "days": [
+  {
+   "date": "2026-11-30",
+   "generated_at": "2026-11-30T12:26:07+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "英国教育系统改革",
+     "summary_zh": "英国政府即将推出一次性的课程改革，旨在解决当前教育系统对所有人不公的问题。",
+     "angles": [
+      "因为教育系统不公，所以需要改革以惠及所有人。"
+     ],
+     "evidence": [],
+     "keywords": [
+      "education reform",
+      "British education system",
+      "equity"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Government to unveil 'once-in-a-generation' curriculum overhaul in England",
+     "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 30 Nov 2026 04:18:33 GMT",
+     "collected_at": "2026-11-30 12:26"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "NHS血液检测技术",
+     "summary_zh": "NHS的ctDNA血液检测技术可能帮助解决数千例神秘的癌症病例。",
+     "angles": [
+      "因为ctDNA检测技术，所以癌症早期诊断成为可能。"
+     ],
+     "evidence": [
+      "NHS"
+     ],
+     "keywords": [
+      "NHS",
+      "ctDNA test",
+      "cancer diagnosis"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "NHS blood test could help solve thousands of mystery cancer cases",
+     "url": "https://www.bbc.co.uk/news/articles/ck62pw71237wo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 30 Nov 2026 00:10:40 GMT",
+     "collected_at": "2026-11-30 12:26"
+    },
+    {
+     "topic": "就业与能力发展",
+     "title_zh": "贫困背景毕业生收入差距",
+     "summary_zh": "研究表明，来自贫困背景的毕业生在职业生涯中比其他毕业生收入低数千英镑。",
+     "angles": [
+      "因为收入差距，所以需要关注教育公平。"
+     ],
+     "evidence": [
+      "Resolution Foundation",
+      "13%"
+     ],
+     "keywords": [
+      "income gap",
+      "education inequality",
+      "graduate employment"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+     "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 30 Nov 2026 00:02:13 GMT",
+     "collected_at": "2026-11-30 12:26"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "非法移民危险旅程",
+     "summary_zh": "年轻西非移民冒着生命危险穿越大西洋，寻求更好的生活。",
+     "angles": [
+      "因为生存压力，所以移民选择危险旅程。"
+     ],
+     "evidence": [],
+     "keywords": [
+      "illegal immigration",
+      "Atlantic crossing",
+      "migrant crisis"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+     "url": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 30 Nov 2026 00:01:40 GMT",
+     "collected_at": "2026-11-30 12:26"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "AI照片用于退款索赔",
+     "summary_zh": "专家表示，对于小企业来说，很难识别和应对使用AI在退款索赔中的可疑行为。",
+     "angles": [
+      "因为AI技术的发展，所以需要加强对商业行为的监管。"
+     ],
+     "evidence": [],
+     "keywords": [
+      "AI technology",
+      "refund claims",
+      "business regulation"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+     "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 29 Nov 2026 20:59:29 GMT",
+     "collected_at": "2026-11-30 12:26"
+    },
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "房东紧急行动计划",
+     "summary_zh": "英国政府要求房东制定紧急行动计划，以应对严重的社会住房风险。",
+     "angles": [
+      "因为住房安全风险，所以需要房东采取紧急措施。"
+     ],
+     "evidence": [
+      "Awaab's Law"
+     ],
+     "keywords": [
+      "social housing",
+      "emergency action plan",
+      "landlord responsibility"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "New deadlines for landlords on serious social housing risks",
+     "url": "https://www.bbc.co.uk/news/articles/cw33gr3ln1r1o?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 29 Nov 2026 22:31:48 GMT",
+     "collected_at": "2026-11-30 12:26"
+    }
+   ]
+  },
   {
    "date": "2026-11-29",
    "generated_at": "2026-11-29T11:53:24+08:00",
