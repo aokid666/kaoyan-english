@@ -1,7 +1,154 @@
 {
  "version": 1,
- "updated": "2026-11-30T12:26:07+08:00",
+ "updated": "2026-12-01T20:00:34+08:00",
  "days": [
+  {
+   "date": "2026-12-01",
+   "generated_at": "2026-12-01T20:00:34+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "人际与家庭",
+     "title_zh": "律师企图控制姐妹财产",
+     "summary_zh": "一名律师使用伪造的文件试图控制年迈姐妹的财产。",
+     "angles": [
+      "因为缺乏监管，律师得以滥用职权，所以加强法律监管至关重要。"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "power of attorney",
+      "elderly sisters",
+      "financial control",
+      "solicitor abuse"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "Power of attorney expert tried to seize control of elderly sisters' money, BBC finds",
+     "url": "https://www.bbc.co.uk/news/articles/cqy7r6nrkzv2o?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 01 Dec 2026 06:00:15 GMT",
+     "collected_at": "2026-12-01 20:00"
+    },
+    {
+     "topic": "人际与家庭",
+     "title_zh": "律师及其公司未妥善解释所得款项",
+     "summary_zh": "律师及其公司从姐妹那里获得了超过11,000英镑，但未能对这些款项做出合理说明。",
+     "angles": [
+      "前提是透明度，律师及其公司应承担起解释所得款项的责任。"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "accountability",
+      "unexplained funds",
+      "solicitor firm",
+      "financial transparency"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "Watch: BBC confronts solicitor who tried to take control of elderly sisters' finances",
+     "url": "https://www.bbc.co.uk/news/videos/cxj05enzn707o?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 01 Dec 2026 06:00:29 GMT",
+     "collected_at": "2026-12-01 20:00"
+    },
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "邮政局Horizon丑闻受害者呼吁采取行动",
+     "summary_zh": "超过900名邮政局长被错误起诉，原因是Horizon计算机系统提供的错误信息。",
+     "angles": [
+      "因为技术错误，无辜者受到惩罚，所以提高技术系统的准确性至关重要。"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "Post Office scandal",
+      "Horizon system",
+      "wrongful prosecution",
+      "technology accuracy"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
+     "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 01 Dec 2026 11:49:59 GMT",
+     "collected_at": "2026-12-01 20:00"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "Anthropic发现加密技术潜在缺陷",
+     "summary_zh": "Anthropic表示，他们发现了加密技术的潜在缺陷，但这些缺陷对今天的网络安全系统没有影响。",
+     "angles": [
+      "因为加密技术是网络安全的关键，所以定期检查和更新技术至关重要。"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "encryption technology",
+      "online security",
+      "potential flaws",
+      "Anthropic"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "Anthropic says it has found potential flaws in encryption technology",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 01 Dec 2026 08:40:34 GMT",
+     "collected_at": "2026-12-01 20:00"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "青少年携带刀具现象",
+     "summary_zh": "苏格兰在二十年前减少了刀犯罪，但现在有担忧称青少年又开始携带刀具。",
+     "angles": [
+      "因为社会环境的变化，青少年行为也随之改变，所以关注青少年心理健康很重要。"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "teenage knife crime",
+      "social environment",
+      "youth mental health",
+      "crime prevention"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "My 12-year-old son was attacked with a machete. Why are young boys carrying blades?",
+     "url": "https://www.bbc.co.uk/news/articles/crgj3yz333ejo?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 01 Dec 2026 06:03:20 GMT",
+     "collected_at": "2026-12-01 20:00"
+    },
+    {
+     "topic": "就业与能力发展",
+     "title_zh": "英伟达成为价值数万亿美元的公司",
+     "summary_zh": "英伟达在短短几年内成长成为世界上最重要的科技公司之一。",
+     "angles": [
+      "因为科技创新，英伟达得以快速发展，所以持续投资研发至关重要。"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "Nvidia",
+      "technology company",
+      "innovation",
+      "research and development"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "How Nvidia became a money-making machine worth trillions",
+     "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 01 Dec 2026 10:22:28 GMT",
+     "collected_at": "2026-12-01 20:00"
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "generated_at": "2026-11-30T12:26:07+08:00",
