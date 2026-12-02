@@ -1,7 +1,168 @@
 {
  "version": 1,
- "updated": "2026-12-01T20:00:34+08:00",
+ "updated": "2026-12-03T02:23:53+08:00",
  "days": [
+  {
+   "date": "2026-12-03",
+   "generated_at": "2026-12-03T02:23:53+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "双重银行账户建议",
+     "summary_zh": "英国AI部长建议人们考虑开设双重银行账户以预防网络中断。",
+     "angles": [
+      "因为网络中断风险增加，所以建议双重银行账户以保障资金安全。",
+      "前提是网络中断，双重账户能提供紧急资金来源。"
+     ],
+     "evidence": [],
+     "keywords": [
+      "cyber shutdown",
+      "bank accounts",
+      "precaution",
+      "financial security"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "Open second bank account in case of cyber shutdown, AI minister advises",
+     "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 02 Dec 2026 14:48:03 GMT",
+     "collected_at": "2026-12-03 02:23"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "网络上的错误信息传播",
+     "summary_zh": "BBC发现，青少年因在网络上散布关于避孕药的错误信息而被支付费用，这可能导致青少年怀孕率上升。",
+     "angles": [
+      "因为错误信息在社交媒体上的传播，所以青少年怀孕率有所上升。",
+      "前提是错误信息泛滥，需要加强网络信息监管。"
+     ],
+     "evidence": [
+      "BBC",
+      "social media",
+      "teenage pregnancies"
+     ],
+     "keywords": [
+      "misinformation",
+      "social media",
+      "teenage pregnancy",
+      "regulation"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Teenagers paid for spreading misinformation about the pill online, BBC finds",
+     "url": "https://www.bbc.co.uk/news/articles/cmd61xv101yvo?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 02 Dec 2026 06:03:28 GMT",
+     "collected_at": "2026-12-03 02:23"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "新课程准备孩子面对未来",
+     "summary_zh": "英国教育部长表示，新课程改革是“一代人以来最大的转变”，旨在为孩子们未来的学习做准备。",
+     "angles": [
+      "因为课程改革，所以孩子们将更好地适应未来的学习需求。",
+      "前提是教育改革，新课程能激发孩子的学习兴趣。"
+     ],
+     "evidence": [
+      "BBC 教育",
+      "curriculum reform",
+      "future readiness"
+     ],
+     "keywords": [
+      "curriculum reform",
+      "future readiness",
+      "education",
+      "learning needs"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "New curriculum will prepare 'children for the future', minister tells MPs",
+     "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 30 Nov 2026 18:08:55 GMT",
+     "collected_at": "2026-12-03 02:23"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "新GCSE和减少考试时间",
+     "summary_zh": "英国政府正在改革英格兰学校的教学内容和评估方式，包括新的GCSE和减少考试时间。",
+     "angles": [
+      "因为教学内容和评估方式的改革，所以学生的学习压力将减轻。",
+      "前提是改革教育体系，有助于提高教育质量。"
+     ],
+     "evidence": [
+      "BBC 教育",
+      "GCSE",
+      "assessment reform"
+     ],
+     "keywords": [
+      "GCSE",
+      "assessment reform",
+      "education system",
+      "quality improvement"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "New GCSEs and reduced exam time - key takeaways from England's curriculum changes",
+     "url": "https://www.bbc.co.uk/news/articles/cqz0kxx24zrro?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 30 Nov 2026 18:02:15 GMT",
+     "collected_at": "2026-12-03 02:23"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "英国课程改革的原因",
+     "summary_zh": "BBC报道了英国政府宣布改革英格兰学校的教学内容和评估方式的原因。",
+     "angles": [
+      "因为教育评估方式的改革，所以学生的综合素质将得到提升。",
+      "前提是教育改革，有助于培养学生的全面能力。"
+     ],
+     "evidence": [
+      "BBC 教育",
+      "curriculum assessment",
+      "comprehensive development"
+     ],
+     "keywords": [
+      "curriculum assessment",
+      "comprehensive development",
+      "education reform",
+      "student abilities"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Why is England's curriculum changing?",
+     "url": "https://www.bbc.co.uk/news/videos/c6y0xk9vzv22o?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 30 Nov 2026 17:55:56 GMT",
+     "collected_at": "2026-12-03 02:23"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "课程改革帮助学生找到激情",
+     "summary_zh": "教育部长表示，课程改革意味着青少年可以选择创造性或技术性选项，并放弃一些人文科目。",
+     "angles": [
+      "因为课程改革，所以青少年能更好地找到自己的兴趣所在。",
+      "前提是教育改革，有助于培养学生的个性。"
+     ],
+     "evidence": [
+      "BBC 教育",
+      "curriculum reform",
+      "individuality development"
+     ],
+     "keywords": [
+      "curriculum reform",
+      "individuality",
+      "student passion",
+      "education"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
+     "url": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 29 Nov 2026 13:38:36 GMT",
+     "collected_at": "2026-12-03 02:23"
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "generated_at": "2026-12-01T20:00:34+08:00",
