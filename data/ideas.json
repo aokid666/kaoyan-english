@@ -1,7 +1,100 @@
 {
  "version": 1,
- "updated": "2026-12-03T02:23:53+08:00",
+ "updated": "2026-12-04T06:13:22+08:00",
  "days": [
+  {
+   "date": "2026-12-04",
+   "generated_at": "2026-12-04T06:13:22+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "待分类",
+     "title_zh": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "summary_zh": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "BBC News",
+     "source_title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 21:35:35 GMT",
+     "collected_at": "2026-12-04 06:13"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "Children still being left behind because of where they live, Ofsted warns",
+     "summary_zh": "The watchdog has published its first annual report since changing its inspections system last year.",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "BBC 教育",
+     "source_title": "Children still being left behind because of where they live, Ofsted warns",
+     "url": "https://www.bbc.co.uk/news/articles/c6vg2jem2x7vo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 13:37:50 GMT",
+     "collected_at": "2026-12-04 06:13"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+     "summary_zh": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a contr",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "The Guardian",
+     "source_title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+     "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+     "published": "Thu, 03 Dec 2026 16:13:15 GMT",
+     "collected_at": "2026-12-04 06:13"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "Farage tells Zia Yusuf ‘I’m the boss’ after claim ex-Tories in Reform UK are banned from devising migration policy – as it happened",
+     "summary_zh": "Reform leader rebukes his home affairs spokesman for having previous claim that former Tories were banned from policy decisions Nigel Farage , the Reform UK lea",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "Guardian 教育",
+     "source_title": "Farage tells Zia Yusuf ‘I’m the boss’ after claim ex-Tories in Reform UK are banned from devising migration policy – as it happened",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
+     "published": "Thu, 03 Dec 2026 18:01:01 GMT",
+     "collected_at": "2026-12-04 06:13"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+     "summary_zh": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of US tech companies including Anthropic, Microso",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "Guardian 科技",
+     "source_title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+     "published": "Thu, 03 Dec 2026 16:23:58 GMT",
+     "collected_at": "2026-12-04 06:13"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
+     "summary_zh": "The law will fast-track US datacenter and fracking projects, undermining tribal sovereignty, critics say Donald Trump has signed into law a sweeping bill that r",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "Guardian 环境",
+     "source_title": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
+     "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law",
+     "published": "Thu, 03 Dec 2026 20:33:32 GMT",
+     "collected_at": "2026-12-04 06:13"
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "generated_at": "2026-12-03T02:23:53+08:00",
