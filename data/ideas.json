@@ -1,7 +1,160 @@
 {
  "version": 1,
- "updated": "2026-12-04T06:13:22+08:00",
+ "updated": "2026-12-05T12:37:20+08:00",
  "days": [
+  {
+   "date": "2026-12-05",
+   "generated_at": "2026-12-05T12:37:20+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "性教育扩展至18岁",
+     "summary_zh": "英国政府支持一项法案，将强制性的性教育扩展至18岁。",
+     "angles": [
+      "因为性教育的重要性，所以扩展至18岁有助于个人成长。",
+      "前提是教育内容合适，扩展性教育可以提升年轻人的自我认知。"
+     ],
+     "evidence": [
+      "BBC 教育"
+     ],
+     "keywords": [
+      "sex education",
+      "compulsory",
+      "personal growth",
+      "self-awareness"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Government backs proposed law extending compulsory sex education to 18",
+     "url": "https://www.bbc.co.uk/news/articles/cmy86y3leljgo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 17:30:31 GMT",
+     "collected_at": "2026-12-05 12:37"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "教育不平等问题",
+     "summary_zh": "Ofsted警告，由于居住地不同，孩子们的教育机会仍然不平等。",
+     "angles": [
+      "因为居住地不同，所以孩子们的教育资源分配不均。",
+      "前提是改善教育资源分配，可以减少教育不平等。"
+     ],
+     "evidence": [
+      "Ofsted"
+     ],
+     "keywords": [
+      "education inequality",
+      "resource allocation",
+      "residential location",
+      "opportunity"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Children still being left behind because of where they live, Ofsted warns",
+     "url": "https://www.bbc.co.uk/news/articles/c6vg2jem2x7vo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 13:37:50 GMT",
+     "collected_at": "2026-12-05 12:37"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "托儿所监控试点",
+     "summary_zh": "英国将从2027年9月开始在90家托儿所试点使用CCTV监控。",
+     "angles": [
+      "因为托儿所安全的重要性，所以监控试点有助于提高安全性。",
+      "前提是监控措施得当，可以保护儿童安全。"
+     ],
+     "evidence": [
+      "BBC 教育"
+     ],
+     "keywords": [
+      "nursery",
+      "CCTV",
+      "safety",
+      "试点"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Parents of baby who died in nursery say CCTV pilot is 'leap forward'",
+     "url": "https://www.bbc.co.uk/news/articles/c6n4edw1v77do?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 11:48:07 GMT",
+     "collected_at": "2026-12-05 12:37"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "学校教育问题",
+     "summary_zh": "教育部长批评学校计划，称其为“邪恶”，与首相发生激烈冲突。",
+     "angles": [
+      "因为学校教育过于应试，所以导致学生压力过大。",
+      "前提是改革教育体系，可以减轻学生负担。"
+     ],
+     "evidence": [
+      "BBC 教育"
+     ],
+     "keywords": [
+      "school education",
+      "examination-oriented",
+      "pressure",
+      "reform"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Badenoch brands school plans 'evil' in angry clash with PM",
+     "url": "https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 02 Dec 2026 17:21:15 GMT",
+     "collected_at": "2026-12-05 12:37"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "新课程改革",
+     "summary_zh": "教育部长表示，新课程将帮助孩子们为未来做准备。",
+     "angles": [
+      "因为新课程更注重实践能力，所以有助于孩子们适应未来。",
+      "前提是课程改革得当，可以提升教育质量。"
+     ],
+     "evidence": [
+      "BBC 教育"
+     ],
+     "keywords": [
+      "curriculum reform",
+      "practical skills",
+      "future preparation",
+      "quality"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "New curriculum will prepare 'children for the future', minister tells MPs",
+     "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 30 Nov 2026 18:08:55 GMT",
+     "collected_at": "2026-12-05 12:37"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "金融素养与信息识别",
+     "summary_zh": "国家课程改革将包括对小学生进行公民教育和金融素养教育。",
+     "angles": [
+      "因为金融素养和信息识别能力的重要性，所以纳入课程有助于孩子们成长。",
+      "前提是教育内容得当，可以提升孩子们的这些能力。"
+     ],
+     "evidence": [
+      "BBC 教育"
+     ],
+     "keywords": [
+      "financial literacy",
+      "information recognition",
+      "children's growth",
+      "education content"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Pupils to learn financial literacy and how to spot misinformation",
+     "url": "https://www.bbc.co.uk/news/articles/cjr4gqwv21n3o?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 29 Nov 2026 00:28:45 GMT",
+     "collected_at": "2026-12-05 12:37"
+    }
+   ]
+  },
   {
    "date": "2026-12-04",
    "generated_at": "2026-12-04T06:13:22+08:00",
