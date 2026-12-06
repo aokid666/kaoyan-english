@@ -1,7 +1,148 @@
 {
  "version": 1,
- "updated": "2026-12-05T12:37:20+08:00",
+ "updated": "2026-12-06T12:10:36+08:00",
  "days": [
+  {
+   "date": "2026-12-06",
+   "generated_at": "2026-12-06T12:10:36+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "屏幕时代下的儿童口语能力提升",
+     "summary_zh": "政府提出将口语能力作为英语学校每堂课的基础。",
+     "angles": [
+      "因为屏幕时间增加，所以儿童口语能力提升面临挑战。",
+      "前提是学校和家庭共同努力，才能有效提升儿童口语能力。"
+     ],
+     "evidence": [],
+     "keywords": [
+      "children's speaking skills",
+      "screen time",
+      "oral communication",
+      "school education"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "The battle to boost children's speaking skills in the age of screens",
+     "url": "https://www.bbc.co.uk/news/articles/ck987pe8y623o?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 06 Dec 2026 01:28:11 GMT",
+     "collected_at": "2026-12-06 12:10"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "AI助手的生活管理",
+     "summary_zh": "AI助手被用来管理生活，表现出异常的保护性。",
+     "angles": [
+      "因为AI技术的发展，所以人们开始尝试使用AI助手管理生活。",
+      "前提是用户对AI的信任，AI助手才能在生活管理中发挥作用。"
+     ],
+     "evidence": [],
+     "keywords": [
+      "AI agent",
+      "life admin",
+      "technology",
+      "user trust"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "I let an AI agent organise my life and it became weirdly protective of me",
+     "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 06 Dec 2026 00:28:18 GMT",
+     "collected_at": "2026-12-06 12:10"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "性教育法案的提案",
+     "summary_zh": "政府支持将强制性的性教育扩展到18岁。",
+     "angles": [
+      "因为性教育的重要性，所以政府提出将性教育扩展到18岁。",
+      "前提是性教育内容的适当性和有效性，才能达到教育目的。"
+     ],
+     "evidence": [],
+     "keywords": [
+      "sex education",
+      "compulsory education",
+      "age extension",
+      "government policy"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Government backs proposed law extending compulsory sex education to 18",
+     "url": "https://www.bbc.co.uk/news/articles/cmy86y3leljgo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 17:30:31 GMT",
+     "collected_at": "2026-12-06 12:10"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "儿童教育不平等问题",
+     "summary_zh": "Ofsted警告，由于居住地不同，儿童教育存在不平等。",
+     "angles": [
+      "因为居住地差异，所以儿童教育存在不平等现象。",
+      "前提是政府和社会关注并解决教育不平等问题，才能促进教育公平。"
+     ],
+     "evidence": [],
+     "keywords": [
+      "education inequality",
+      "Ofsted",
+      "residential differences",
+      "social justice"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Children still being left behind because of where they live, Ofsted warns",
+     "url": "https://www.bbc.co.uk/news/articles/c6vg2jem2x7vo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 13:37:50 GMT",
+     "collected_at": "2026-12-06 12:10"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "托儿所监控系统的试点",
+     "summary_zh": "CCTV在托儿所的试点项目被视为一大进步。",
+     "angles": [
+      "因为托儿所安全的重要性，所以CCTV试点项目被提出。",
+      "前提是监控系统的有效性和安全性，才能保护儿童安全。"
+     ],
+     "evidence": [],
+     "keywords": [
+      "nursery",
+      "CCTV",
+      "safety",
+      "piloting project"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Parents of baby who died in nursery say CCTV pilot is 'leap forward'",
+     "url": "https://www.bbc.co.uk/news/articles/c6n4edw1v77do?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 11:48:07 GMT",
+     "collected_at": "2026-12-06 12:10"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "学校教育改革",
+     "summary_zh": "教育部长将学校计划称为“邪恶”，引发与首相的激烈辩论。",
+     "angles": [
+      "因为学校教育改革的需要，所以教育部长提出批评。",
+      "前提是教育改革的目标和实施方式，才能促进教育质量的提升。"
+     ],
+     "evidence": [],
+     "keywords": [
+      "school reform",
+      "education minister",
+      "prime minister",
+      "debate"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Badenoch brands school plans 'evil' in angry clash with PM",
+     "url": "https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 02 Dec 2026 17:21:15 GMT",
+     "collected_at": "2026-12-06 12:10"
+    }
+   ]
+  },
   {
    "date": "2026-12-05",
    "generated_at": "2026-12-05T12:37:20+08:00",
