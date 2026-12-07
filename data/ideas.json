@@ -1,7 +1,156 @@
 {
  "version": 1,
- "updated": "2026-12-06T12:10:36+08:00",
+ "updated": "2026-12-07T12:26:01+08:00",
  "days": [
+  {
+   "date": "2026-12-07",
+   "generated_at": "2026-12-07T12:26:01+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "医院走廊护理问题",
+     "summary_zh": "英格兰医院将设立目标，并进入排行榜，旨在到2028年12月根除走廊护理的实践。",
+     "angles": [
+      "因为医院走廊护理存在安全隐患，所以需要设立明确目标来改善医疗服务质量"
+     ],
+     "evidence": [
+      "英格兰"
+     ],
+     "keywords": [
+      "hospital",
+      "corridor care",
+      "quality of service",
+      "healthcare"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Hospital bosses given one month to draw up plans to end corridor care",
+     "url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 07 Dec 2026 00:56:27 GMT",
+     "collected_at": "2026-12-07 12:26"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "华尔街24小时交易",
+     "summary_zh": "亚洲投资者现在可以更方便地在自己的工作时间内交易美国股票。",
+     "angles": [
+      "因为亚洲工作时间与华尔街重叠，所以新的交易时间安排提高了交易便利性"
+     ],
+     "evidence": [
+      "24-hour trading",
+      "Asian financial hubs"
+     ],
+     "keywords": [
+      "Wall Street",
+      "trading hours",
+      "investment",
+      "convenience"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+     "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 07 Dec 2026 04:25:00 GMT",
+     "collected_at": "2026-12-07 12:26"
+    },
+    {
+     "topic": "就业与能力发展",
+     "title_zh": "航空公司破产与票价上涨",
+     "summary_zh": "由于中东冲突引发的燃料成本持续上涨，航空公司面临困境。",
+     "angles": [
+      "因为燃料成本上涨，所以航空公司可能破产，导致票价上涨"
+     ],
+     "evidence": [
+      "Middle East conflict",
+      "fuel costs"
+     ],
+     "keywords": [
+      "airline",
+      "bankruptcy",
+      "ticket prices",
+      "fuel costs"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Will more budget airlines go bankrupt and ticket prices go up?",
+     "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 07 Dec 2026 00:05:38 GMT",
+     "collected_at": "2026-12-07 12:26"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "阅读对儿童的影响",
+     "summary_zh": "父母分享阅读项目如何帮助孩子们提高未来机会。",
+     "angles": [
+      "因为阅读可以丰富孩子的知识，所以它能够提升他们的生活机会"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "reading",
+      "children",
+      "education",
+      "life chances"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 07 Dec 2026 00:05:33 GMT",
+     "collected_at": "2026-12-07 12:26"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "年轻人群中的肠癌",
+     "summary_zh": "越来越多的年轻人被诊断出患有不可治愈的肠癌。",
+     "angles": [
+      "因为生活方式和环境因素，所以年轻人群中的肠癌病例增加"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "bowel cancer",
+      "young people",
+      "health",
+      "lifestyle"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "I found out I had incurable bowel cancer at 21 - you're never 'too young'",
+     "url": "https://www.bbc.co.uk/news/articles/cqgklr4zzvklo?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 06 Dec 2026 21:45:07 GMT",
+     "collected_at": "2026-12-07 12:26"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "性教育扩展到18岁",
+     "summary_zh": "政府支持将强制性的性教育扩展到18岁的提案。",
+     "angles": [
+      "因为性教育对于年轻人的成长至关重要，所以应该将其扩展到18岁"
+     ],
+     "evidence": [
+      "BBC 教育"
+     ],
+     "keywords": [
+      "sex education",
+      "youth",
+      "education",
+      "compulsory"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Government backs proposed law extending compulsory sex education to 18",
+     "url": "https://www.bbc.co.uk/news/articles/cmy86y3leljgo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 17:30:31 GMT",
+     "collected_at": "2026-12-07 12:26"
+    }
+   ]
+  },
   {
    "date": "2026-12-06",
    "generated_at": "2026-12-06T12:10:36+08:00",
