@@ -1,7 +1,100 @@
 {
  "version": 1,
- "updated": "2026-12-07T12:26:01+08:00",
+ "updated": "2026-12-08T16:26:28+08:00",
  "days": [
+  {
+   "date": "2026-12-08",
+   "generated_at": "2026-12-08T16:26:28+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "待分类",
+     "title_zh": "Watch: What we know about UK's under-16s social media ban",
+     "summary_zh": "The BBC's technology editor Zoe Kleinman explains how the ban will work when enforced in May 2027.",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "BBC News",
+     "source_title": "Watch: What we know about UK's under-16s social media ban",
+     "url": "https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 07 Dec 2026 22:27:46 GMT",
+     "collected_at": "2026-12-08 16:26"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "Social media to be banned for under-16s from May",
+     "summary_zh": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "BBC 教育",
+     "source_title": "Social media to be banned for under-16s from May",
+     "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 07 Dec 2026 22:30:03 GMT",
+     "collected_at": "2026-12-08 16:26"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+     "summary_zh": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes In mid-August, Daniel* and three relatives left their home ",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "The Guardian",
+     "source_title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+     "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+     "published": "Tue, 08 Dec 2026 05:00:51 GMT",
+     "collected_at": "2026-12-08 16:26"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "Ofsted to pause school inspections during Sats and in week before Christmas",
+     "summary_zh": "Exclusive: Lucy Powell, the education secretary, is expected to set out reforms on Tuesday that will ease pressure on England’s headteachers and rebuild trust S",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "Guardian 教育",
+     "source_title": "Ofsted to pause school inspections during Sats and in week before Christmas",
+     "url": "https://www.theguardian.com/education/2026/dec/07/ofsted-school-inspections-during-sats-week-before-christmas-lucy-powell-headteachers",
+     "published": "Mon, 07 Dec 2026 22:30:42 GMT",
+     "collected_at": "2026-12-08 16:26"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "UK under-16s social media ban could apply to 150 online services",
+     "summary_zh": "Restriction is expected to affect platforms where users can view each other’s content and have either an infinite feed or recommendation algorithm British teena",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "Guardian 科技",
+     "source_title": "UK under-16s social media ban could apply to 150 online services",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services",
+     "published": "Mon, 07 Dec 2026 23:34:29 GMT",
+     "collected_at": "2026-12-08 16:26"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "How Guy Fieri the wolf could revolutionize our understanding of animal elders",
+     "summary_zh": "Most wolves’ lives are short. But one long-lived male, with white tufts of fur on his head, points to intriguing new possibilities The life of a wolf in North A",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "Guardian 环境",
+     "source_title": "How Guy Fieri the wolf could revolutionize our understanding of animal elders",
+     "url": "https://www.theguardian.com/environment/2026/dec/07/guy-fieri-wolf-north-america-ageing-research",
+     "published": "Mon, 07 Dec 2026 19:00:38 GMT",
+     "collected_at": "2026-12-08 16:26"
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "generated_at": "2026-12-07T12:26:01+08:00",
