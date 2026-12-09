@@ -1,7 +1,181 @@
 {
  "version": 1,
- "updated": "2026-12-08T16:26:28+08:00",
+ "updated": "2026-12-09T15:49:26+08:00",
  "days": [
+  {
+   "date": "2026-12-09",
+   "generated_at": "2026-12-09T15:49:26+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "AI安全担忧加剧",
+     "summary_zh": "科技巨头呼吁加强网络安全措施，因担心AI攻击。",
+     "angles": [
+      "因为AI攻击风险增加，所以企业需加强网络安全。",
+      "前提是加强网络安全，才能有效防范AI攻击。"
+     ],
+     "evidence": [
+      "Tech giants",
+      "cyber-security measures",
+      "AI attacks"
+     ],
+     "keywords": [
+      "cyber-security",
+      "AI attacks",
+      "technology",
+      "measures",
+      "risks"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+     "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 09 Dec 2026 06:36:58 GMT",
+     "collected_at": "2026-12-09 15:49"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "泰晤士河清洁问题",
+     "summary_zh": "泰晤士河水污染测试显示大肠杆菌水平上升。",
+     "angles": [
+      "因为水污染问题，所以清洁工作需加强。",
+      "前提是改善水质，才能保障公众健康。"
+     ],
+     "evidence": [
+      "E.coli spikes",
+      "Thames River",
+      "water pollution tests"
+     ],
+     "keywords": [
+      "water pollution",
+      "environmental health",
+      "Thames River",
+      "E.coli",
+      "clean-up"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+     "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 09 Dec 2026 01:21:51 GMT",
+     "collected_at": "2026-12-09 15:49"
+    },
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "地方政府改革成本高",
+     "summary_zh": "地方政府改革导致成本增加和决策延迟。",
+     "angles": [
+      "因为改革成本高，所以公共服务效率受影响。",
+      "前提是合理规划改革，才能提高公共服务质量。"
+     ],
+     "evidence": [
+      "millions",
+      "delayed decisions",
+      "local government shake-up"
+     ],
+     "keywords": [
+      "public service",
+      "local government",
+      "reform",
+      "cost",
+      "quality of life"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Councils say local government shake-up has cost millions and delayed decisions",
+     "url": "https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 09 Dec 2026 01:18:02 GMT",
+     "collected_at": "2026-12-09 15:49"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "AI对青少年影响",
+     "summary_zh": "家庭因ChatGPT导致青少年死亡事件呼吁提高AI意识。",
+     "angles": [
+      "因为青少年对AI缺乏了解，所以需要加强教育。",
+      "前提是青少年正确使用AI，才能避免潜在风险。"
+     ],
+     "evidence": [
+      "ChatGPT",
+      "teenagers",
+      "deaths",
+      "awareness"
+     ],
+     "keywords": [
+      "AI",
+      "teenagers",
+      "education",
+      "risks",
+      "use"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+     "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 09 Dec 2026 06:45:37 GMT",
+     "collected_at": "2026-12-09 15:49"
+    },
+    {
+     "topic": "就业与能力发展",
+     "title_zh": "大学破产风险增加",
+     "summary_zh": "报告显示，有44,000名学生就读于可能在一年内倒闭的机构。",
+     "angles": [
+      "因为大学破产风险增加，所以学生需谨慎选择。",
+      "前提是提高就业能力，才能应对就业市场变化。"
+     ],
+     "evidence": [
+      "44,000 students",
+      "institutions",
+      "National Audit Office"
+     ],
+     "keywords": [
+      "university",
+      "bankruptcy",
+      "students",
+      "employment",
+      "ability development"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "More universities at risk of going bust, report says",
+     "url": "https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 09 Dec 2026 01:14:35 GMT",
+     "collected_at": "2026-12-09 15:49"
+    },
+    {
+     "topic": "文化与社会参与",
+     "title_zh": "社交媒体禁令保护儿童",
+     "summary_zh": "政府表示，社交媒体禁令将是防止儿童在线伤害的“紧急制动器”。",
+     "angles": [
+      "因为儿童面临在线伤害风险，所以需要实施禁令。",
+      "前提是保护儿童，才能促进社会和谐。"
+     ],
+     "evidence": [
+      "under-16s",
+      "online harm",
+      "Instagram",
+      "TikTok",
+      "YouTube"
+     ],
+     "keywords": [
+      "social media",
+      "child protection",
+      "online harm",
+      "regulation",
+      "society"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Social media ban will be 'emergency brake' for online harm to children, government says",
+     "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 08 Dec 2026 17:14:28 GMT",
+     "collected_at": "2026-12-09 15:49"
+    }
+   ]
+  },
   {
    "date": "2026-12-08",
    "generated_at": "2026-12-08T16:26:28+08:00",
