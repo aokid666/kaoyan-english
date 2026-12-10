@@ -1,7 +1,100 @@
 {
  "version": 1,
- "updated": "2026-12-09T15:49:26+08:00",
+ "updated": "2026-12-10T19:24:42+08:00",
  "days": [
+  {
+   "date": "2026-12-10",
+   "generated_at": "2026-12-10T19:24:42+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "待分类",
+     "title_zh": "Eritrean nationals blocked from visiting UK",
+     "summary_zh": "The Home Office said the “unprecedented response” was as a result of the Eritrean government’s refusal to take back criminals and failed asylum seekers.",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "BBC News",
+     "source_title": "Eritrean nationals blocked from visiting UK",
+     "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 10 Dec 2026 11:23:56 GMT",
+     "collected_at": "2026-12-10 19:24"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "More universities at risk of going bust, report says",
+     "summary_zh": "The National Audit Office says 44,000 students are at institutions that could fold within a year",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "BBC 教育",
+     "source_title": "More universities at risk of going bust, report says",
+     "url": "https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 09 Dec 2026 12:34:44 GMT",
+     "collected_at": "2026-12-10 19:24"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+     "summary_zh": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investi",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "The Guardian",
+     "source_title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+     "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+     "published": "Thu, 10 Dec 2026 06:00:20 GMT",
+     "collected_at": "2026-12-10 19:24"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "Trump administration removes American Bar Association as official accreditor of law schools",
+     "summary_zh": "Schools can still receive accreditation ⁠from ABA, but may need alternative ​accreditors to receive federal student aid The US Department of Education on Wednes",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "Guardian 教育",
+     "source_title": "Trump administration removes American Bar Association as official accreditor of law schools",
+     "url": "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor",
+     "published": "Thu, 10 Dec 2026 00:53:20 GMT",
+     "collected_at": "2026-12-10 19:24"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "Amazon trials step-climbing robot delivery dog in Texas",
+     "summary_zh": "Company says the new system is ‘collaborative’ as it joins fleet of unmanned warehouse robots and aerial drones It has unnerving red eyes, feet that work as whe",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "Guardian 科技",
+     "source_title": "Amazon trials step-climbing robot delivery dog in Texas",
+     "url": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
+     "published": "Wed, 09 Dec 2026 22:39:12 GMT",
+     "collected_at": "2026-12-10 19:24"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "Dow will pay for Louisiana tap water tests for likely cancer-causing toxin after investigation",
+     "summary_zh": "Move comes after Floodlight/Guardian investigation revealed facility near New Orleans released 40 tons of chemical in 2024 Dow will pay for new water tests afte",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "Guardian 环境",
+     "source_title": "Dow will pay for Louisiana tap water tests for likely cancer-causing toxin after investigation",
+     "url": "https://www.theguardian.com/us-news/2026/dec/09/dow-louisiana-test-tap-water-toxin",
+     "published": "Wed, 09 Dec 2026 16:30:03 GMT",
+     "collected_at": "2026-12-10 19:24"
+    }
+   ]
+  },
   {
    "date": "2026-12-09",
    "generated_at": "2026-12-09T15:49:26+08:00",
