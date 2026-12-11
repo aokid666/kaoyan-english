@@ -1,7 +1,164 @@
 {
  "version": 1,
- "updated": "2026-12-10T19:24:42+08:00",
+ "updated": "2026-12-11T20:13:06+08:00",
  "days": [
+  {
+   "date": "2026-12-11",
+   "generated_at": "2026-12-11T20:13:06+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "医院走廊护理问题",
+     "summary_zh": "报道指出，英格兰26家医院信托机构处理了上个月一半的走廊病例。",
+     "angles": [
+      "因为医院资源分配不均，所以患者护理质量受到影响。",
+      "前提是改善医院走廊护理条件，患者的生活质量才能得到提升。"
+     ],
+     "evidence": [
+      "26",
+      "120"
+     ],
+     "keywords": [
+      "hospital",
+      "corridor care",
+      "patient",
+      "quality of life"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
+     "url": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 11 Dec 2026 01:04:29 GMT",
+     "collected_at": "2026-12-11 20:13"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "足球运动员患神经退行性疾病风险高",
+     "summary_zh": "研究发现，职业足球运动员患运动神经元病的风险是普通人的两倍。",
+     "angles": [
+      "因为职业足球运动员的身体承受巨大压力，所以更容易患上神经退行性疾病。",
+      "前提是提高运动员的健康意识，才能降低患病风险。"
+     ],
+     "evidence": [
+      "double the risk"
+     ],
+     "keywords": [
+      "footballer",
+      "motor neurone disease",
+      "risk",
+      "health"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Professional footballers face double the risk of motor neurone disease, long-term study finds",
+     "url": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 11 Dec 2026 00:18:04 GMT",
+     "collected_at": "2026-12-11 20:13"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "加油站油价差异问题",
+     "summary_zh": "竞争监管机构表示，在零售商竞争较少的地区，加油站对汽油的收费更高。",
+     "angles": [
+      "因为市场垄断，所以消费者在特定地区支付更高的油价。",
+      "前提是加强市场监管，消费者才能享受到公平的价格。"
+     ],
+     "evidence": [
+      "12p",
+      "retailers"
+     ],
+     "keywords": [
+      "petrol",
+      "price",
+      "market",
+      "consumer"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+     "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 11 Dec 2026 08:45:53 GMT",
+     "collected_at": "2026-12-11 20:13"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "长期疼痛患者诊断困难",
+     "summary_zh": "Beth Smith分享了她多年遭受疼痛、疲劳和面部潮红症状，但医生却怀疑她是心理作用。",
+     "angles": [
+      "因为医疗资源不足，所以患者难以获得准确诊断。",
+      "前提是提高医疗水平，患者才能得到及时治疗。"
+     ],
+     "evidence": [],
+     "keywords": [
+      "pain",
+      "diagnosis",
+      "healthcare",
+      "patient"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "I was in excruciating pain for years but doctors asked if it was all in my head",
+     "url": "https://www.bbc.co.uk/news/articles/cm3egn09pjgxo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 11 Dec 2026 01:21:52 GMT",
+     "collected_at": "2026-12-11 20:13"
+    },
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "学校花费大量资金培训导师",
+     "summary_zh": "Longridge High School花费10,000英镑培训与“学徒”明星相关的导师。",
+     "angles": [
+      "因为学校对导师培训的投入，所以学生的教育质量有望提高。",
+      "前提是合理分配教育资源，才能保证教育质量。"
+     ],
+     "evidence": [
+      "£10k",
+      "mentors",
+      "Belief Coding"
+     ],
+     "keywords": [
+      "school",
+      "training",
+      "education",
+      "resource"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "School spent £10k on mentors trained in Apprentice star's unproven technique",
+     "url": "https://www.bbc.co.uk/news/articles/cmdx1qyk6073o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 11 Dec 2026 09:55:10 GMT",
+     "collected_at": "2026-12-11 20:13"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "监管机构对未成年人社交媒体禁令的态度",
+     "summary_zh": "Ofcom表示不会回避与科技公司就未成年人社交媒体禁令的斗争。",
+     "angles": [
+      "因为社交媒体对未成年人的负面影响，所以需要实施禁令。",
+      "前提是加强监管，才能保护未成年人的健康成长。"
+     ],
+     "evidence": [
+      "under-16s",
+      "social media",
+      "ban"
+     ],
+     "keywords": [
+      "regulator",
+      "technology",
+      "social media",
+      "child"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+     "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 10 Dec 2026 08:18:07 GMT",
+     "collected_at": "2026-12-11 20:13"
+    }
+   ]
+  },
   {
    "date": "2026-12-10",
    "generated_at": "2026-12-10T19:24:42+08:00",
