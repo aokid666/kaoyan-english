@@ -1,7 +1,172 @@
 {
  "version": 1,
- "updated": "2026-12-11T20:13:06+08:00",
+ "updated": "2026-12-12T20:25:05+08:00",
  "days": [
+  {
+   "date": "2026-12-12",
+   "generated_at": "2026-12-12T20:25:05+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "逆龄挑战",
+     "summary_zh": "BBC记者Chloe Hayward尝试在10周内降低自己的生物年龄10年。",
+     "angles": [
+      "通过健康生活方式，可以延缓衰老过程"
+     ],
+     "evidence": [
+      "10周",
+      "BBC"
+     ],
+     "keywords": [
+      "ageing",
+      "wellness",
+      "lifestyle",
+      "biological age",
+      "BBC"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "I tried to lower my biological age by 10 years in 10 weeks - here's how",
+     "url": "https://www.bbc.co.uk/news/articles/cqly4dgdplg3o?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 12 Dec 2026 02:03:00 GMT",
+     "collected_at": "2026-12-12 20:25"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "手术前饮水指南更新",
+     "summary_zh": "NHS更新了手术前饮水指南，允许病人在手术前喝水。",
+     "angles": [
+      "科学指导的更新有助于提高患者体验"
+     ],
+     "evidence": [
+      "NHS",
+      "two hours before surgery"
+     ],
+     "keywords": [
+      "NHS",
+      "surgery",
+      "fluid intake",
+      "guidelines",
+      "patient experience"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Outdated 'no water' advice for surgery patients scrapped by NHS",
+     "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 12 Dec 2026 00:11:39 GMT",
+     "collected_at": "2026-12-12 20:25"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "航班数据泄露事件",
+     "summary_zh": "Ryanair和Jet2航空公司遭受数据泄露，影响约575,000名乘客。",
+     "angles": [
+      "数据安全是科技时代的重要议题"
+     ],
+     "evidence": [
+      "575,000 passengers",
+      "Ryanair",
+      "Jet2"
+     ],
+     "keywords": [
+      "data breach",
+      "passengers",
+      "Ryanair",
+      "Jet2",
+      "data security"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+     "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 12 Dec 2026 11:14:55 GMT",
+     "collected_at": "2026-12-12 20:25"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "保护稀有蝙蝠的家园改造",
+     "summary_zh": "为保护稀有蝙蝠，英国对一栋石屋和一栋旧农舍进行了改造。",
+     "angles": [
+      "环境保护与人类居住的和谐共生"
+     ],
+     "evidence": [
+      "£260,000",
+      "rare bats",
+      "stone building",
+      "old cottage"
+     ],
+     "keywords": [
+      "environmental protection",
+      "bat",
+      "home renovation",
+      "harmony",
+      "species"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Rare bats get £260,000 home renovation to protect species",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 12 Dec 2026 07:12:44 GMT",
+     "collected_at": "2026-12-12 20:25"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "如何控制开支",
+     "summary_zh": "专家分享如何控制开支，避免过度消费。",
+     "angles": [
+      "合理规划开支是个人财务健康的关键"
+     ],
+     "evidence": [
+      "budget",
+      "experts",
+      "spending"
+     ],
+     "keywords": [
+      "budgeting",
+      "financial health",
+      "expenses",
+      "control",
+      "tips"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Are you already spending too much? Here's how to stop",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 07 Dec 2026 09:11:39 GMT",
+     "collected_at": "2026-12-12 20:25"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "社交媒体禁令草案",
+     "summary_zh": "Ofcom发布草案指南，禁止16岁以下儿童访问社交媒体。",
+     "angles": [
+      "保护未成年人免受网络伤害是社会责任"
+     ],
+     "evidence": [
+      "Ofcom",
+      "under-16s",
+      "social media",
+      "May 26"
+     ],
+     "keywords": [
+      "Ofcom",
+      "social media",
+      "under-16s",
+      "online harm",
+      "regulation"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+     "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 10 Dec 2026 08:18:07 GMT",
+     "collected_at": "2026-12-12 20:25"
+    }
+   ]
+  },
   {
    "date": "2026-12-11",
    "generated_at": "2026-12-11T20:13:06+08:00",
