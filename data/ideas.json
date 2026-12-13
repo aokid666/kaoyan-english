@@ -1,7 +1,154 @@
 {
  "version": 1,
- "updated": "2026-12-12T20:25:05+08:00",
+ "updated": "2026-12-13T18:10:10+08:00",
  "days": [
+  {
+   "date": "2026-12-13",
+   "generated_at": "2026-12-13T18:10:10+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "经济紧缩的社会影响",
+     "summary_zh": "英国首相宣布了为期十年的计划，旨在解决经济紧缩带来的社会问题。",
+     "angles": [
+      "因为经济紧缩，所以社会问题加剧；前提是有效的政策，社会问题才能得到缓解"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "economic austerity",
+      "social impact",
+      "policy",
+      "solution"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Burnham says plan will address 'social vandalism' of austerity",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 13 Dec 2026 03:07:27 GMT",
+     "collected_at": "2026-12-13 18:10"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "圣诞期间的旅行和邮政服务",
+     "summary_zh": "报道提供了关于圣诞和新年期间旅行和邮政服务的必要信息。",
+     "angles": [
+      "因为圣诞期间交通繁忙，所以提前规划旅行很重要；前提是了解邮政服务时间，可以避免延误"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "Christmas travel",
+      "postal service",
+      "planning",
+      "timeliness"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "Christmas travel and last day for post: Your essential guide to the festive period",
+     "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 13 Dec 2026 00:10:35 GMT",
+     "collected_at": "2026-12-13 18:10"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "可卡因在日常生活中的流行",
+     "summary_zh": "可卡因死亡人数超过海洛因，慈善机构警告人们低估了风险。",
+     "angles": [
+      "因为可卡因使用增加，所以死亡人数上升；前提是提高公众意识，可以减少滥用"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "cocaine",
+      "drug abuse",
+      "public awareness",
+      "health risk"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "'We called it our morning coffee': The deadly rise of cocaine in everyday life",
+     "url": "https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 13 Dec 2026 01:08:30 GMT",
+     "collected_at": "2026-12-13 18:10"
+    },
+    {
+     "topic": "文化与社会参与",
+     "title_zh": "博物馆的变化",
+     "summary_zh": "博物馆在过去20年中发生了变化，更加注重派对、商店和体验。",
+     "angles": [
+      "因为社会需求的变化，所以博物馆功能多样化；前提是公众参与，博物馆才能持续发展"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "museum",
+      "change",
+      "public engagement",
+      "diversification"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+     "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 13 Dec 2026 00:33:20 GMT",
+     "collected_at": "2026-12-13 18:10"
+    },
+    {
+     "topic": "人际与家庭",
+     "title_zh": "纪念被杀害的厨师",
+     "summary_zh": "被杀害的厨师的家庭呼吁团结，同时在美国各地举行集会。",
+     "angles": [
+      "因为社会暴力，所以家庭需要团结；前提是公众关注，可以促进社会安全"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "social violence",
+      "family unity",
+      "public attention",
+      "safety"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+     "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 13 Dec 2026 00:13:23 GMT",
+     "collected_at": "2026-12-13 18:10"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "对未成年人在社交媒体上禁令的斗争",
+     "summary_zh": "监管机构正在制定指导方针，以阻止16岁以下的儿童访问网站。",
+     "angles": [
+      "因为未成年人容易受到网络伤害，所以需要禁令；前提是有效的监管，可以保护未成年人"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "social media",
+      "under-16s",
+      "regulation",
+      "protection"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+     "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 10 Dec 2026 08:18:07 GMT",
+     "collected_at": "2026-12-13 18:10"
+    }
+   ]
+  },
   {
    "date": "2026-12-12",
    "generated_at": "2026-12-12T20:25:05+08:00",
