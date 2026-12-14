@@ -1,7 +1,160 @@
 {
  "version": 1,
- "updated": "2026-12-13T18:10:10+08:00",
+ "updated": "2026-12-14T18:56:25+08:00",
  "days": [
+  {
+   "date": "2026-12-14",
+   "generated_at": "2026-12-14T18:56:25+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "人际与家庭",
+     "title_zh": "夫妻间性侵犯事件",
+     "summary_zh": "一名女性在丈夫下药后遭到陌生人强奸，她表示这种事情可能发生在任何人身上。",
+     "angles": [
+      "因为缺乏警惕，所以容易遭受性侵犯。",
+      "前提是家庭关系不和谐，所以更容易发生此类事件。"
+     ],
+     "evidence": [
+      "BBC Newsnight"
+     ],
+     "keywords": [
+      "domestic violence",
+      "sexual assault",
+      "marital relationship",
+      "safety awareness"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "Woman raped by strangers after husband drugged her tells BBC it could happen to anyone",
+     "url": "https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 14 Dec 2026 06:00:13 GMT",
+     "collected_at": "2026-12-14 18:56"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "家庭聚餐费用分担",
+     "summary_zh": "家庭在圣诞节聚餐时共同分担费用，既减轻了经济负担，又可能让人感到尴尬。",
+     "angles": [
+      "因为经济压力，所以需要分担费用。",
+      "前提是家庭关系良好，所以愿意分担费用。"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "family gathering",
+      "financial burden",
+      "cost-sharing",
+      "awkwardness"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "Should I ask my family to pay towards Christmas dinner?",
+     "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 14 Dec 2026 00:01:45 GMT",
+     "collected_at": "2026-12-14 18:56"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "儿童医院感染HIV",
+     "summary_zh": "一名七岁的儿童在医院接受治疗时感染了HIV，现在只剩下几周的生命。",
+     "angles": [
+      "因为医疗设施不完善，所以导致感染。",
+      "前提是医疗体系存在漏洞，所以需要加强监管。"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "HIV infection",
+      "medical facility",
+      "systemic flaw",
+      "healthcare system"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "Andy contracted HIV from infected blood aged seven – now he's got weeks to live",
+     "url": "https://www.bbc.co.uk/news/articles/cm70277e48j9o?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 14 Dec 2026 06:21:45 GMT",
+     "collected_at": "2026-12-14 18:56"
+    },
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "脑癌研究资金投入",
+     "summary_zh": "一名患者向首相呼吁增加对脑癌研究的资金投入，并因此获得奖项。",
+     "angles": [
+      "因为脑癌研究缺乏资金，所以进展缓慢。",
+      "前提是公众关注，所以政府会增加投入。"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "brain cancer research",
+      "public appeal",
+      "government investment",
+      "public awareness"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "A plea that moved the PM - Archie Goodburn wins Helen Rollason award",
+     "url": "https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 13 Dec 2026 20:18:05 GMT",
+     "collected_at": "2026-12-14 18:56"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "限制16岁以下儿童使用社交媒体",
+     "summary_zh": "英国监管机构正在制定指导方针，以阻止16岁以下的儿童访问社交媒体网站。",
+     "angles": [
+      "因为社交媒体对儿童有害，所以需要限制。",
+      "前提是家长和学校共同努力，所以能更好地保护儿童。"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "social media",
+      "child protection",
+      "regulatory guidance",
+      "parental involvement"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC 教育",
+     "source_title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+     "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 10 Dec 2026 08:18:07 GMT",
+     "collected_at": "2026-12-14 18:56"
+    },
+    {
+     "topic": "就业与能力发展",
+     "title_zh": "AI辅助学习广告误导",
+     "summary_zh": "一些AI辅助学习工具的广告被禁止，因为这些广告含有误导性陈述。",
+     "angles": [
+      "因为广告误导，所以消费者受到欺骗。",
+      "前提是消费者缺乏辨别能力，所以需要加强监管。"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "AI learning tools",
+      "advertising deception",
+      "consumer protection",
+      "regulatory oversight"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC 教育",
+     "source_title": "AI revision adverts aimed at students banned after making misleading claims",
+     "url": "https://www.bbc.co.uk/news/articles/c623j28p8zlko?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 09 Dec 2026 01:11:36 GMT",
+     "collected_at": "2026-12-14 18:56"
+    }
+   ]
+  },
   {
    "date": "2026-12-13",
    "generated_at": "2026-12-13T18:10:10+08:00",
