@@ -1,7 +1,172 @@
 {
  "version": 1,
- "updated": "2026-12-14T18:56:25+08:00",
+ "updated": "2026-12-16T00:56:18+08:00",
  "days": [
+  {
+   "date": "2026-12-16",
+   "generated_at": "2026-12-16T00:56:18+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "就业与能力发展",
+     "title_zh": "汽车金融补偿计划取消",
+     "summary_zh": "英国取消汽车金融补偿计划，预计影响1900万司机，每人平均赔偿约829英镑。",
+     "angles": [
+      "因为汽车金融补偿计划取消，所以司机面临可能的支付延迟。",
+      "前提是司机曾签订被误导的协议，才能获得赔偿。"
+     ],
+     "evidence": [
+      "19 million",
+      "£829"
+     ],
+     "keywords": [
+      "car finance",
+      "compensation scheme",
+      "payment delay",
+      "driver",
+      "mis-sold agreement"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+     "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 15 Dec 2026 16:46:39 GMT",
+     "collected_at": "2026-12-16 00:56"
+    },
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "社会护理系统改革",
+     "summary_zh": "英国政府被要求对英格兰的社会护理系统进行彻底改革。",
+     "angles": [
+      "因为社会护理系统存在问题，所以需要实施激进改革。",
+      "前提是政府能够实施改革，才能改善社会护理服务。"
+     ],
+     "evidence": [
+      "radical reform"
+     ],
+     "keywords": [
+      "social care system",
+      "reform",
+      "government",
+      "England",
+      "Baroness Casey"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
+     "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 15 Dec 2026 10:02:22 GMT",
+     "collected_at": "2026-12-16 00:56"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "超市数据泄露",
+     "summary_zh": "英国超市Sainsbury's遭受数据泄露，客户信息可能被犯罪分子窃取。",
+     "angles": [
+      "因为Sainsbury's数据泄露，所以客户隐私受到威胁。",
+      "前提是客户信息被泄露，可能导致身份盗窃等问题。"
+     ],
+     "evidence": [
+      "data breach",
+      "criminals",
+      "Food to Order website"
+     ],
+     "keywords": [
+      "data breach",
+      "Sainsbury's",
+      "customer information",
+      "cyber incidents",
+      "criminals"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+     "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 15 Dec 2026 13:07:23 GMT",
+     "collected_at": "2026-12-16 00:56"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "护士和助产士被警告不要窥探病人记录",
+     "summary_zh": "英国监管机构警告护士和助产士，不当访问病人记录将违反职业道德。",
+     "angles": [
+      "因为不当访问病人记录，所以违反了职业道德。",
+      "前提是医护人员应遵守职业道德，保护病人隐私。"
+     ],
+     "evidence": [
+      "ethical code of conduct"
+     ],
+     "keywords": [
+      "nurses",
+      "midwives",
+      "patient records",
+      "ethical breach",
+      "UK regulator"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Nurses and midwives warned against snooping on patient records",
+     "url": "https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 15 Dec 2026 11:00:43 GMT",
+     "collected_at": "2026-12-16 00:56"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "女性互助克服毒瘾",
+     "summary_zh": "女性从戒毒中恢复过来，通过女性专用的住房和支援来防止复吸。",
+     "angles": [
+      "因为女性专用的住房和支援，所以帮助女性克服毒瘾。",
+      "前提是提供适当的支持，才能帮助戒毒者成功康复。"
+     ],
+     "evidence": [
+      "female-only housing",
+      "support",
+      "prevent relapse"
+     ],
+     "keywords": [
+      "female recovery",
+      "addiction",
+      "support",
+      "rehabilitation",
+      "female-only housing"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "The women helping each other to beat addiction",
+     "url": "https://www.bbc.co.uk/news/articles/c3qj5p9kq9wwo?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 15 Dec 2026 06:04:33 GMT",
+     "collected_at": "2026-12-16 00:56"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "首相警告AI事件可能近在咫尺",
+     "summary_zh": "英国首相警告，危险的AI事件可能在未来几周内发生。",
+     "angles": [
+      "因为AI技术发展迅速，所以存在潜在的安全风险。",
+      "前提是政府应采取措施，以确保AI的安全使用。"
+     ],
+     "evidence": [
+      "dangerous AI incident",
+      "weeks away"
+     ],
+     "keywords": [
+      "AI",
+      "dangerous incident",
+      "prime minister",
+      "technology",
+      "safety risk"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Dangerous AI incident could be weeks away, warns PM",
+     "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 15 Dec 2026 13:21:46 GMT",
+     "collected_at": "2026-12-16 00:56"
+    }
+   ]
+  },
   {
    "date": "2026-12-14",
    "generated_at": "2026-12-14T18:56:25+08:00",
