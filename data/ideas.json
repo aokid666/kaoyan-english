@@ -1,7 +1,165 @@
 {
  "version": 1,
- "updated": "2026-12-16T00:56:18+08:00",
+ "updated": "2026-12-17T11:25:46+08:00",
  "days": [
+  {
+   "date": "2026-12-17",
+   "generated_at": "2026-12-17T11:25:46+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "权力下放计划",
+     "summary_zh": "英国首相宣布一项十年计划，旨在将权力归还给民众。",
+     "angles": [
+      "因为权力下放，所以民众参与度提高",
+      "前提是计划有效实施，民众才能受益"
+     ],
+     "evidence": [
+      "2023"
+     ],
+     "keywords": [
+      "power decentralization",
+      "public participation",
+      "government plan",
+      "quality of life"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+     "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 16 Dec 2026 22:31:12 GMT",
+     "collected_at": "2026-12-17 11:25"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "气温新纪录",
+     "summary_zh": "气象办公室表示，2026年将是英国有记录以来最热的一年。",
+     "angles": [
+      "因为气候变化，所以极端天气增多",
+      "前提是采取行动，才能减缓气候变化"
+     ],
+     "evidence": [
+      "2026",
+      "Met Office"
+     ],
+     "keywords": [
+      "climate change",
+      "temperature record",
+      "extreme weather",
+      "environmental action"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "2026 will be warmest year ever for UK, Met Office says",
+     "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 17 Dec 2026 00:51:09 GMT",
+     "collected_at": "2026-12-17 11:25"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "自来水安全问题",
+     "summary_zh": "尽管自来水安全，但人们对瓶装水的需求增加。",
+     "angles": [
+      "因为对水质担忧，所以选择瓶装水",
+      "前提是提高水质透明度，才能减少担忧"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "tap water",
+      "bottled water",
+      "water quality",
+      "public concern"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Britain's tap water is overwhelmingly safe. So why are some people worried?",
+     "url": "https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 17 Dec 2026 01:02:16 GMT",
+     "collected_at": "2026-12-17 11:25"
+    },
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "司法失误赔偿",
+     "summary_zh": "报告建议对司法失误受害者进行赔偿。",
+     "angles": [
+      "因为司法失误，所以受害者应得到赔偿",
+      "前提是完善司法系统，才能减少失误"
+     ],
+     "evidence": [
+      "BBC News",
+      "Law Commission"
+     ],
+     "keywords": [
+      "judicial mistake",
+      "compensation",
+      "legal system",
+      "social justice"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Miscarriage of justice victims deserve payouts for failings, report urges",
+     "url": "https://www.bbc.co.uk/news/articles/ck868z8017p6o?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 17 Dec 2026 01:09:39 GMT",
+     "collected_at": "2026-12-17 11:25"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "谷歌AI工具争议",
+     "summary_zh": "谷歌因推广AI工具给儿童和学校而面临10亿美元罚款。",
+     "angles": [
+      "因为AI工具不当推广，所以影响儿童教育",
+      "前提是加强监管，才能保护儿童权益"
+     ],
+     "evidence": [
+      "2023",
+      "Google",
+      "$1bn"
+     ],
+     "keywords": [
+      "AI tools",
+      "child education",
+      "regulation",
+      "digital ethics"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+     "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 16 Dec 2026 21:15:58 GMT",
+     "collected_at": "2026-12-17 11:25"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "Meta青少年政策调整",
+     "summary_zh": "Meta针对美国青少年用户推出新政策，包括屏幕休息和父母控制。",
+     "angles": [
+      "因为青少年过度使用屏幕，所以需要限制",
+      "前提是家长和学校共同参与，才能有效实施"
+     ],
+     "evidence": [
+      "2023",
+      "$18bn settlement"
+     ],
+     "keywords": [
+      "Meta",
+      "teenagers",
+      "screen time",
+      "parental control"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Meta launches changes for teens in US following $18bn settlement",
+     "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 16 Dec 2026 13:31:55 GMT",
+     "collected_at": "2026-12-17 11:25"
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "generated_at": "2026-12-16T00:56:18+08:00",
