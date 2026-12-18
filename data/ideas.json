@@ -1,7 +1,166 @@
 {
  "version": 1,
- "updated": "2026-12-17T11:25:46+08:00",
+ "updated": "2026-12-18T10:36:41+08:00",
  "days": [
+  {
+   "date": "2026-12-18",
+   "generated_at": "2026-12-18T10:36:41+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "网络安全的混乱阶段",
+     "summary_zh": "最近两个月，黑客攻击活动激增，影响了服务和大型品牌。",
+     "angles": [
+      "因为黑客攻击工具的进步，所以网络安全面临更大挑战。",
+      "前提是加强网络安全意识，才能有效应对黑客攻击。"
+     ],
+     "evidence": [
+      "2023年"
+     ],
+     "keywords": [
+      "cyber security",
+      "hacking",
+      "technology",
+      "challenge",
+      "awareness"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+     "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 18 Dec 2026 00:32:48 GMT",
+     "collected_at": "2026-12-18 10:36"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "骑自行车闯红灯的原因及解决方案",
+     "summary_zh": "研究表明，一些骑自行车的人闯红灯，可能需要行为科学的方法来解决。",
+     "angles": [
+      "因为缺乏交通规则意识，所以骑自行车的人容易闯红灯。",
+      "前提是提高交通规则教育，可以减少骑自行车闯红灯的现象。"
+     ],
+     "evidence": [
+      "研究结论"
+     ],
+     "keywords": [
+      "cycling",
+      "traffic rules",
+      "behavioural science",
+      "education",
+      "solution"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Why some cyclists run red lights - and what could stop them",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 18 Dec 2026 00:01:55 GMT",
+     "collected_at": "2026-12-18 10:36"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "社交媒体审核员的工作压力与心理健康",
+     "summary_zh": "一名社交媒体审核员因工作压力过大而去世，引发对其工作环境和心理健康问题的关注。",
+     "angles": [
+      "因为工作环境压力大，所以社交媒体审核员面临心理健康风险。",
+      "前提是改善工作环境，可以降低社交媒体审核员的心理健康风险。"
+     ],
+     "evidence": [
+      "2023年"
+     ],
+     "keywords": [
+      "social media",
+      "moderator",
+      "mental health",
+      "work environment",
+      "stress"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+     "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 18 Dec 2026 00:34:48 GMT",
+     "collected_at": "2026-12-18 10:36"
+    },
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "圣诞节前的流感警告",
+     "summary_zh": "在繁忙的节日季节之前，英国英格兰地区的流感水平持续较高。",
+     "angles": [
+      "因为流感季节的到来，所以需要提高公众的防范意识。",
+      "前提是加强公共卫生措施，可以降低流感传播的风险。"
+     ],
+     "evidence": [
+      "2023年"
+     ],
+     "keywords": [
+      "flu",
+      "public health",
+      "prevention",
+      "season",
+      "awareness"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "With one week to go will it be a white Christmas?",
+     "url": "https://www.bbc.co.uk/weather/articles/cq4gnne4p849o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 18 Dec 2026 00:37:14 GMT",
+     "collected_at": "2026-12-18 10:36"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "数据泄露后的应对措施",
+     "summary_zh": "随着越来越多的公司遭受数据泄露，个人需要采取措施保护自己的信息。",
+     "angles": [
+      "因为数据泄露的风险增加，所以个人需要提高信息保护意识。",
+      "前提是采取有效的安全措施，可以降低数据泄露的风险。"
+     ],
+     "evidence": [
+      "2023年"
+     ],
+     "keywords": [
+      "data breach",
+      "information security",
+      "protection",
+      "measures",
+      "risk"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "A company has been hacked and my data has been stolen - what should I do?",
+     "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 17 Dec 2026 10:07:16 GMT",
+     "collected_at": "2026-12-18 10:36"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "TikTok被罚款并要求停止‘上瘾特性’",
+     "summary_zh": "TikTok因被指控具有上瘾特性而被罚款19亿欧元，并要求停止这些特性。",
+     "angles": [
+      "因为TikTok的上瘾特性，所以对青少年有负面影响。",
+      "前提是限制上瘾特性，可以保护青少年的心理健康。"
+     ],
+     "evidence": [
+      "2023年"
+     ],
+     "keywords": [
+      "TikTok",
+      "addictive features",
+      "fine",
+      "mental health",
+      "regulation"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+     "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 17 Dec 2026 14:03:48 GMT",
+     "collected_at": "2026-12-18 10:36"
+    }
+   ]
+  },
   {
    "date": "2026-12-17",
    "generated_at": "2026-12-17T11:25:46+08:00",
