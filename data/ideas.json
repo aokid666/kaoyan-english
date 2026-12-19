@@ -1,7 +1,100 @@
 {
  "version": 1,
- "updated": "2026-12-18T10:36:41+08:00",
+ "updated": "2026-12-19T10:26:59+08:00",
  "days": [
+  {
+   "date": "2026-12-19",
+   "generated_at": "2026-12-19T10:26:59+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "待分类",
+     "title_zh": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+     "summary_zh": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "BBC News",
+     "source_title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 18 Dec 2026 23:54:54 GMT",
+     "collected_at": "2026-12-19 10:26"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+     "summary_zh": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "BBC 教育",
+     "source_title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 18 Dec 2026 15:20:54 GMT",
+     "collected_at": "2026-12-19 10:26"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+     "summary_zh": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "The Guardian",
+     "source_title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+     "published": "Fri, 18 Dec 2026 20:06:26 GMT",
+     "collected_at": "2026-12-19 10:26"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "The lost children: how love, patience – and horses – are helping those excluded from education in Honduras",
+     "summary_zh": "A project in a unique setting has helped hundreds of neurodivergent children prepare to make their way in the world at a pace that works for them Words and phot",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "Guardian 教育",
+     "source_title": "The lost children: how love, patience – and horses – are helping those excluded from education in Honduras",
+     "url": "https://www.theguardian.com/global-development/2026/dec/18/honduras-education-children-learning-difficulties-neurodivergent",
+     "published": "Fri, 18 Dec 2026 11:00:08 GMT",
+     "collected_at": "2026-12-19 10:26"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+     "summary_zh": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you’re c",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "Guardian 科技",
+     "source_title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+     "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+     "published": "Fri, 18 Dec 2026 08:22:11 GMT",
+     "collected_at": "2026-12-19 10:26"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "Crack in California cliffside amid record tides prompts emergency repair work",
+     "summary_zh": "Ritz-Carlton, Laguna Nigel, which is perched on top of the cliff, owns the slope where the crack appeared An alarming crack in a southern California cliffside b",
+     "angles": [],
+     "evidence": [],
+     "keywords": [],
+     "essay_type": "通用",
+     "source": "Guardian 环境",
+     "source_title": "Crack in California cliffside amid record tides prompts emergency repair work",
+     "url": "https://www.theguardian.com/us-news/2026/dec/17/california-cliffside-crack-el-nino-ritz-carlton",
+     "published": "Fri, 18 Dec 2026 00:04:50 GMT",
+     "collected_at": "2026-12-19 10:26"
+    }
+   ]
+  },
   {
    "date": "2026-12-18",
    "generated_at": "2026-12-18T10:36:41+08:00",
