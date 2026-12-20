@@ -1,7 +1,163 @@
 {
  "version": 1,
- "updated": "2026-12-19T10:26:59+08:00",
+ "updated": "2026-12-20T10:07:49+08:00",
  "days": [
+  {
+   "date": "2026-12-20",
+   "generated_at": "2026-12-20T10:07:49+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "鸟类鸣叫的科学启示",
+     "summary_zh": "BBC科学记者Victoria Gill分享了她如何通过研究鸟类鸣叫来获得心灵慰藉。",
+     "angles": [
+      "因为鸟类鸣叫具有节奏和模式，所以能够为人类提供心理上的安慰。"
+     ],
+     "evidence": [
+      "BBC"
+     ],
+     "keywords": [
+      "birdsong",
+      "science",
+      "comfort",
+      "human"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "Discovering birdsong's secret language during my painful year",
+     "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 20 Dec 2026 00:17:49 GMT",
+     "collected_at": "2026-12-20 10:07"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "AI作弊疑云与悲剧",
+     "summary_zh": "韩国学生教练Lee Jin-woo因考试作弊疑云自杀，引发对考试重要性的关注。",
+     "angles": [
+      "因为考试在韩国年轻人未来中扮演重要角色，所以作弊行为可能导致严重后果。"
+     ],
+     "evidence": [
+      "Korea"
+     ],
+     "keywords": [
+      "AI cheating",
+      "exams",
+      "future",
+      "consequences"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+     "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 19 Dec 2026 23:05:29 GMT",
+     "collected_at": "2026-12-20 10:07"
+    },
+    {
+     "topic": "人际与家庭",
+     "title_zh": "家庭与改过自新",
+     "summary_zh": "一个家庭收养年轻罪犯，认为家庭生活比监狱更有助于他们改过自新。",
+     "angles": [
+      "因为家庭生活可以提供情感支持和正面榜样，所以有助于年轻罪犯改过自新。"
+     ],
+     "evidence": [
+      "BBC"
+     ],
+     "keywords": [
+      "family",
+      "reoffending",
+      "support",
+      "rehabilitation"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "This family share a home with young offenders - and say it's tougher than regular prison",
+     "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 20 Dec 2026 00:49:44 GMT",
+     "collected_at": "2026-12-20 10:07"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "徒步旅行热潮与安全担忧",
+     "summary_zh": "肯尼亚人越来越热衷于徒步旅行，但事故和死亡人数也在增加。",
+     "angles": [
+      "因为徒步旅行越来越受欢迎，所以需要加强安全措施以避免事故。"
+     ],
+     "evidence": [
+      "Kenyans",
+      "hiking",
+      "accidents",
+      "safety"
+     ],
+     "keywords": [
+      "hiking",
+      "safety",
+      "environment",
+      "concerns"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+     "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 20 Dec 2026 01:15:27 GMT",
+     "collected_at": "2026-12-20 10:07"
+    },
+    {
+     "topic": "人际与家庭",
+     "title_zh": "心脏病患者的圣诞卡片",
+     "summary_zh": "两位患有罕见心脏病的儿童设计了一款获奖的圣诞卡片。",
+     "angles": [
+      "因为他们的设计展示了坚韧和乐观，所以赢得了比赛。"
+     ],
+     "evidence": [
+      "Christmas card",
+      "heart conditions",
+      "winning",
+      "optimism"
+     ],
+     "keywords": [
+      "Christmas",
+      "heart conditions",
+      "children",
+      "design"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "Friends win Christmas card competition with design inspired by their heart conditions",
+     "url": "https://www.bbc.co.uk/news/articles/cm3rg55ge7jpo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 17 Dec 2026 05:58:51 GMT",
+     "collected_at": "2026-12-20 10:07"
+    },
+    {
+     "topic": "就业与能力发展",
+     "title_zh": "剑桥大学校长否认不当行为指控",
+     "summary_zh": "剑桥大学对一名高级官员的不当行为进行了调查。",
+     "angles": [
+      "因为大学需要确保师生关系的适当性，所以进行了调查。"
+     ],
+     "evidence": [
+      "Cambridge",
+      "university",
+      "investigation",
+      "staff-student relationships"
+     ],
+     "keywords": [
+      "university",
+      "investigation",
+      "misconduct",
+      "education"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC 教育",
+     "source_title": "Cambridge chancellor denies misconduct towards students after university investigation",
+     "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 19 Dec 2026 14:49:15 GMT",
+     "collected_at": "2026-12-20 10:07"
+    }
+   ]
+  },
   {
    "date": "2026-12-19",
    "generated_at": "2026-12-19T10:26:59+08:00",
