@@ -1,7 +1,172 @@
 {
  "version": 1,
- "updated": "2026-12-20T10:07:49+08:00",
+ "updated": "2026-12-21T10:27:31+08:00",
  "days": [
+  {
+   "date": "2026-12-21",
+   "generated_at": "2026-12-21T10:27:31+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "毒品无人机威胁印度旁遮普地区",
+     "summary_zh": "无人机携带海洛因从巴基斯坦越境至印度旁遮普，导致当地家庭失去孩子。",
+     "angles": [
+      "因为毒品问题严重，所以需要加强边境监控和打击毒品走私"
+     ],
+     "evidence": [
+      "无人机",
+      "海洛因",
+      "巴基斯坦",
+      "印度旁遮普"
+     ],
+     "keywords": [
+      "drug drones",
+      "Punjab",
+      "addiction",
+      "border control"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+     "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 21 Dec 2026 00:12:22 GMT",
+     "collected_at": "2026-12-21 10:27"
+    },
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "格拉斯哥狂欢节游乐设施事故前两年已发出安全警告",
+     "summary_zh": "在游乐设施发生故障导致儿童受伤和两名妇女严重受伤之前，已有安全警告。",
+     "angles": [
+      "前提是游乐设施安全检查到位，可以减少事故发生"
+     ],
+     "evidence": [
+      "安全警告",
+      "游乐设施故障",
+      "儿童受伤",
+      "妇女受伤"
+     ],
+     "keywords": [
+      "carnival ride",
+      "accident",
+      "safety warning",
+      "prevention"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Safety warning issued two years before Glasgow carnival ride accident",
+     "url": "https://www.bbc.co.uk/news/articles/c83vvxr5k903o?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 20 Dec 2026 15:38:02 GMT",
+     "collected_at": "2026-12-21 10:27"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "圣诞假期对饮食和健身的影响",
+     "summary_zh": "圣诞假期期间，高糖高脂食物增加，纤维摄入减少，对身体健康有影响。",
+     "angles": [
+      "因为假期饮食不规律，所以需要合理安排饮食和锻炼"
+     ],
+     "evidence": [
+      "高糖高脂",
+      "纤维摄入减少",
+      "饮食不规律",
+      "身体健康"
+     ],
+     "keywords": [
+      "holiday diet",
+      "fitness",
+      "health impact",
+      "dietary balance"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "How much damage can a Christmas break actually do to your diet and fitness?",
+     "url": "https://www.bbc.co.uk/news/articles/cr1ew4y994ylo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 21 Dec 2026 00:36:12 GMT",
+     "collected_at": "2026-12-21 10:27"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "如何正确使用除湿器",
+     "summary_zh": "在寒冷的房屋中，除湿器可以帮助减少冷凝，防止潮湿、霉菌和过敏原。",
+     "angles": [
+      "因为正确使用除湿器可以改善居住环境，所以需要了解其使用方法"
+     ],
+     "evidence": [
+      "冷凝",
+      "潮湿",
+      "霉菌",
+      "过敏原"
+     ],
+     "keywords": [
+      "dehumidifier",
+      "household appliance",
+      "condensation",
+      "allergens"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Are you using your dehumidifier wrong? Three expert tips on how to get the most out of them",
+     "url": "https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 21 Dec 2026 00:41:33 GMT",
+     "collected_at": "2026-12-21 10:27"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "在痛苦的一年中发现鸟鸣的秘密语言",
+     "summary_zh": "BBC的Victoria Gill通过研究鸟鸣，揭示了其如何为人类提供安慰。",
+     "angles": [
+      "因为自然声音可以缓解压力，所以应该更多关注自然声音的研究和应用"
+     ],
+     "evidence": [
+      "鸟鸣",
+      "人类安慰",
+      "自然声音",
+      "压力缓解"
+     ],
+     "keywords": [
+      "birdsong",
+      "nature sounds",
+      "comfort",
+      "stress relief"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Discovering birdsong's secret language during my painful year",
+     "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 20 Dec 2026 00:17:49 GMT",
+     "collected_at": "2026-12-21 10:27"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "如何处理不想要的圣诞礼物",
+     "summary_zh": "专家分享了一些处理不想要的圣诞礼物的技巧，如保留标签并立即出售。",
+     "angles": [
+      "因为合理处理礼物可以减少浪费，所以应该学习如何处理不想要的礼物"
+     ],
+     "evidence": [
+      "圣诞礼物",
+      "浪费",
+      "处理技巧",
+      "减少浪费"
+     ],
+     "keywords": [
+      "Christmas gifts",
+      "waste reduction",
+      "handling tips",
+      "donation"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+     "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 21 Dec 2026 00:43:14 GMT",
+     "collected_at": "2026-12-21 10:27"
+    }
+   ]
+  },
   {
    "date": "2026-12-20",
    "generated_at": "2026-12-20T10:07:49+08:00",
