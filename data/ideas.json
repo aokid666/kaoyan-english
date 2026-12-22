@@ -1,7 +1,158 @@
 {
  "version": 1,
- "updated": "2026-12-21T10:27:31+08:00",
+ "updated": "2026-12-22T12:03:49+08:00",
  "days": [
+  {
+   "date": "2026-12-22",
+   "generated_at": "2026-12-22T12:03:49+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "AI芯片出口限制",
+     "summary_zh": "美国国会通过针对英伟达的AI芯片出口限制法案，引发了对芯片技术竞争中美国与中国差距的关注。",
+     "angles": [
+      "因为美国对芯片技术的担忧，所以通过了出口限制法案"
+     ],
+     "evidence": [
+      "Nvidia scandal",
+      "US Congress"
+     ],
+     "keywords": [
+      "AI chip",
+      "export restriction",
+      "technology competition",
+      "US Congress"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 22 Dec 2026 01:35:15 GMT",
+     "collected_at": "2026-12-22 12:03"
+    },
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "英国婴儿检查",
+     "summary_zh": "研究发现，英格兰部分地区在婴儿检查中使用了资质较低的员工。",
+     "angles": [
+      "因为缺乏合格的检查人员，所以婴儿检查的质量受到影响"
+     ],
+     "evidence": [
+      "BBC analysis"
+     ],
+     "keywords": [
+      "baby check",
+      "health visitor",
+      "England",
+      "public service"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+     "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 22 Dec 2026 00:08:36 GMT",
+     "collected_at": "2026-12-22 12:03"
+    },
+    {
+     "topic": "文化与社会参与",
+     "title_zh": "亚里士多德学校的马赛克",
+     "summary_zh": "在亚里士多德教授亚历山大大帝的学校遗址发现了一块大型马赛克。",
+     "angles": [
+      "因为马赛克的历史价值，所以这一发现具有重要意义"
+     ],
+     "evidence": [
+      "Greece's culture minister",
+      "Classical era mosaic"
+     ],
+     "keywords": [
+      "mosaic",
+      "Aristotle",
+      "school",
+      "Classical era"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+     "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 21 Dec 2026 17:59:27 GMT",
+     "collected_at": "2026-12-22 12:03"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "SpaceX回收火箭助推器",
+     "summary_zh": "SpaceX成功捕捉了Starship火箭发射后的助推器。",
+     "angles": [
+      "因为SpaceX的技术进步，所以实现了火箭助推器的回收"
+     ],
+     "evidence": [
+      "SpaceX",
+      "Starship rocket"
+     ],
+     "keywords": [
+      "SpaceX",
+      "rocket booster",
+      "launch",
+      "technology"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "SpaceX successfully catches booster after Starship rocket launch",
+     "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 21 Dec 2026 22:13:31 GMT",
+     "collected_at": "2026-12-22 12:03"
+    },
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "格拉斯哥狂欢节事故",
+     "summary_zh": "在格拉斯哥狂欢节事故前一天，两名游乐设施被检查员关闭。",
+     "angles": [
+      "因为安全担忧，所以游乐设施被关闭"
+     ],
+     "evidence": [
+      "Health and Safety Executive",
+      "Glasgow carnival accident"
+     ],
+     "keywords": [
+      "carnival",
+      "ride",
+      "accident",
+      "public safety"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Two rides shut down by inspectors day before Glasgow carnival accident",
+     "url": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 21 Dec 2026 17:15:26 GMT",
+     "collected_at": "2026-12-22 12:03"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "科学发现",
+     "summary_zh": "今年最大的科学发现，包括微小粒子到古代沉船的发现。",
+     "angles": [
+      "因为科学的进步，所以有了这些令人兴奋的发现"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "scientific discovery",
+      "particles",
+      "shipwrecks",
+      "yearly achievements"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+     "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 22 Dec 2026 01:03:42 GMT",
+     "collected_at": "2026-12-22 12:03"
+    }
+   ]
+  },
   {
    "date": "2026-12-21",
    "generated_at": "2026-12-21T10:27:31+08:00",
