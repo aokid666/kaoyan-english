@@ -1,7 +1,160 @@
 {
  "version": 1,
- "updated": "2026-12-22T12:03:49+08:00",
+ "updated": "2026-12-23T11:30:08+08:00",
  "days": [
+  {
+   "date": "2026-12-23",
+   "generated_at": "2026-12-23T11:30:08+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "亚马逊部落出现",
+     "summary_zh": "巴西亚马逊地区的一个未接触部落突然出现，引发了对国家政策的质疑。",
+     "angles": [
+      "因为部落与外界接触，所以需要制定相应的保护政策。",
+      "前提是保护自然环境，才能维护部落的传统生活方式。"
+     ],
+     "evidence": [
+      "巴西政府",
+      "亚马逊雨林"
+     ],
+     "keywords": [
+      "Amazon tribe",
+      "environmental policy",
+      "traditional lifestyle"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+     "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 23 Dec 2026 00:36:26 GMT",
+     "collected_at": "2026-12-23 11:30"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "SpaceX火箭回收",
+     "summary_zh": "SpaceX成功回收了Starship火箭的两个阶段，这是历史上首次。",
+     "angles": [
+      "因为火箭回收技术进步，所以可以降低发射成本。",
+      "前提是继续研发，火箭回收技术将更加成熟。"
+     ],
+     "evidence": [
+      "SpaceX",
+      "Starship rocket"
+     ],
+     "keywords": [
+      "SpaceX",
+      "rocket recovery",
+      "space technology"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "SpaceX makes historic double catch of Starship rocket",
+     "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 22 Dec 2026 20:13:34 GMT",
+     "collected_at": "2026-12-23 11:30"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "年度科学发现",
+     "summary_zh": "回顾今年的一些重大科学发现，包括微小粒子到古代沉船。",
+     "angles": [
+      "因为科学研究不断进步，所以人类对世界的认识不断深化。",
+      "前提是持续投入科研，未来将有更多突破。"
+     ],
+     "evidence": [
+      "科学期刊",
+      "年度报告"
+     ],
+     "keywords": [
+      "scientific discoveries",
+      "research progress",
+      "innovation"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+     "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 22 Dec 2026 01:03:42 GMT",
+     "collected_at": "2026-12-23 11:30"
+    },
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "超市蔬菜促销引发农民愤怒",
+     "summary_zh": "超市以极低价格销售蔬菜，导致农民感到不满。",
+     "angles": [
+      "因为价格竞争激烈，所以农民收入减少。",
+      "前提是政府监管，可以平衡市场秩序。"
+     ],
+     "evidence": [
+      "农民协会",
+      "市场调查"
+     ],
+     "keywords": [
+      "supermarket promotion",
+      "farmer income",
+      "market regulation"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Festive 1p supermarket veg sale causes farmer fury",
+     "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 22 Dec 2026 15:02:11 GMT",
+     "collected_at": "2026-12-23 11:30"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "俄罗斯与乌克兰袭击桥梁",
+     "summary_zh": "俄罗斯和乌克兰在圣诞节前增加对桥梁的袭击，引发了对和平的希望。",
+     "angles": [
+      "因为战争破坏基础设施，所以和平谈判更加迫切。",
+      "前提是国际社会的干预，可以促成和平。"
+     ],
+     "evidence": [
+      "联合国",
+      "和平谈判"
+     ],
+     "keywords": [
+      "bridge attacks",
+      "war damage",
+      "peace negotiation"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+     "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 22 Dec 2026 21:32:03 GMT",
+     "collected_at": "2026-12-23 11:30"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "儿童智能手机使用",
+     "summary_zh": "首相表示，给年幼儿童提供智能手机就像给他们香烟一样。",
+     "angles": [
+      "因为过度使用智能手机对儿童健康有害，所以需要限制。",
+      "前提是家长教育，孩子可以正确使用科技。"
+     ],
+     "evidence": [
+      "儿童健康报告",
+      "家长意见调查"
+     ],
+     "keywords": [
+      "smartphone use",
+      "child health",
+      "parental education"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "PM says smartphones for young children like giving them cigarettes",
+     "url": "https://www.bbc.co.uk/news/articles/crkgg98k2j7eo?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 22 Dec 2026 11:33:04 GMT",
+     "collected_at": "2026-12-23 11:30"
+    }
+   ]
+  },
   {
    "date": "2026-12-22",
    "generated_at": "2026-12-22T12:03:49+08:00",
