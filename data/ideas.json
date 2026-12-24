@@ -1,7 +1,166 @@
 {
  "version": 1,
- "updated": "2026-12-23T11:30:08+08:00",
+ "updated": "2026-12-24T11:34:58+08:00",
  "days": [
+  {
+   "date": "2026-12-24",
+   "generated_at": "2026-12-24T11:34:58+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "无人机限制在国防设施",
+     "summary_zh": "英国在超过150个国防设施实施无人机禁飞区，以应对近期军事基地发生的一系列高调事件。",
+     "angles": [
+      "因为无人机威胁，所以实施禁飞区以保护军事安全"
+     ],
+     "evidence": [
+      "150个国防设施"
+     ],
+     "keywords": [
+      "drone restrictions",
+      "military bases",
+      "airspace",
+      "security"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Drone restrictions introduced at over 150 UK defence sites",
+     "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 24 Dec 2026 00:00:08 GMT",
+     "collected_at": "2026-12-24 11:34"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "超级月亮照亮夜空",
+     "summary_zh": "2026年12月的超级月亮，被称为冷月，是当年最大的月亮，也是自2018年以来最大的。",
+     "angles": [
+      "因为超级月亮的出现，所以夜晚更加明亮"
+     ],
+     "evidence": [
+      "2026年12月",
+      "Cold Moon",
+      "2018年"
+     ],
+     "keywords": [
+      "supermoon",
+      "night sky",
+      "astronomy",
+      "moon"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+     "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 24 Dec 2026 02:24:17 GMT",
+     "collected_at": "2026-12-24 11:34"
+    },
+    {
+     "topic": "文化与社会参与",
+     "title_zh": "日本圣诞习俗",
+     "summary_zh": "日本有自己的圣诞传统，包括装饰、蛋糕和，有时还有约会。",
+     "angles": [
+      "因为文化差异，所以日本有独特的圣诞习俗"
+     ],
+     "evidence": [
+      "日本",
+      "Christmas",
+      "culture"
+     ],
+     "keywords": [
+      "Japanese Christmas",
+      "culture",
+      "tradition",
+      "cake"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+     "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 23 Dec 2026 23:00:52 GMT",
+     "collected_at": "2026-12-24 11:34"
+    },
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "背包客派对留下的垃圾问题",
+     "summary_zh": "背包客在悉尼海滩举办的派对留下大量垃圾，引发了对酒精驱动的派对和垃圾堆积问题的长期紧张。",
+     "angles": [
+      "因为缺乏环保意识，所以派对后留下大量垃圾"
+     ],
+     "evidence": [
+      "悉尼海滩",
+      "backpacker parties",
+      "litter"
+     ],
+     "keywords": [
+      "beach parties",
+      "litter",
+      "environment",
+      "quality of life"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 23 Dec 2026 19:55:03 GMT",
+     "collected_at": "2026-12-24 11:34"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "SpaceX在乌克兰限制Starlink服务",
+     "summary_zh": "SpaceX表示，由于乌克兰进行了大量的未经授权的无人机活动，该公司限制了其在乌克兰的Starlink服务。",
+     "angles": [
+      "因为无人机活动，所以限制Starlink服务"
+     ],
+     "evidence": [
+      "SpaceX",
+      "Starlink",
+      "Ukraine",
+      "drone activity"
+     ],
+     "keywords": [
+      "SpaceX",
+      "Starlink",
+      "drone",
+      "service",
+      "Ukraine"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 23 Dec 2026 23:54:02 GMT",
+     "collected_at": "2026-12-24 11:34"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "剑桥大学校长否认对学生不当行为",
+     "summary_zh": "剑桥大学表示，已对劳工贵族克里斯·史密斯勋爵的“不当师生关系”进行调查，但他否认了这些指控。",
+     "angles": [
+      "因为不当师生关系，所以大学进行调查"
+     ],
+     "evidence": [
+      "剑桥大学",
+      "不当师生关系",
+      "调查"
+     ],
+     "keywords": [
+      "Cambridge University",
+      "misconduct",
+      "staff-student relationships",
+      "investigation"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC 教育",
+     "source_title": "Cambridge chancellor denies misconduct towards students after university investigation",
+     "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 19 Dec 2026 14:49:15 GMT",
+     "collected_at": "2026-12-24 11:34"
+    }
+   ]
+  },
   {
    "date": "2026-12-23",
    "generated_at": "2026-12-23T11:30:08+08:00",
