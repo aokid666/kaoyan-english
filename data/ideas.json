@@ -1,7 +1,182 @@
 {
  "version": 1,
- "updated": "2026-12-24T11:34:58+08:00",
+ "updated": "2026-12-25T11:17:42+08:00",
  "days": [
+  {
+   "date": "2026-12-25",
+   "generated_at": "2026-12-25T11:17:42+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "圣诞夜医护人员的值班体验",
+     "summary_zh": "报道了在圣诞夜，医护人员在一线工作的经历和感受，展现了他们在特殊节日依然坚守岗位的精神。",
+     "angles": [
+      "医护人员在特殊节日坚守岗位，体现了对患者的责任和关爱",
+      "公共服务人员的辛勤工作提升了公众的生活质量"
+     ],
+     "evidence": [],
+     "keywords": [
+      "NHS",
+      "Christmas shift",
+      "health professionals",
+      "patient care",
+      "public service"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "What it's like to work the Christmas shift - by those on the NHS front line",
+     "url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 25 Dec 2026 00:06:55 GMT",
+     "collected_at": "2026-12-25 11:17"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "异常温和的圣诞天气温记录风险",
+     "summary_zh": "报道了英国圣诞期间的异常温和天气可能打破百年的气温记录，引发了对气候变化和健康影响的讨论。",
+     "angles": [
+      "极端天气变化可能对公众健康造成影响",
+      "关注气候变化对于维护健康生活至关重要"
+     ],
+     "evidence": [
+      "UK",
+      "temperature records",
+      "Christmas Eve",
+      "Christmas Day"
+     ],
+     "keywords": [
+      "climate change",
+      "temperature records",
+      "public health",
+      "weather patterns",
+      "environmental impact"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Exceptionally mild Christmas puts century-old record at risk",
+     "url": "https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 24 Dec 2026 13:22:02 GMT",
+     "collected_at": "2026-12-25 11:17"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "流感病例减少但数量仍高",
+     "summary_zh": "报道了英国流感病例在医院的数量有所减少，但整体数量仍然很高，提醒公众关注冬季健康。",
+     "angles": [
+      "流感季节对公众健康构成威胁，需要加强预防措施",
+      "公共卫生系统在应对流感疫情中的重要作用"
+     ],
+     "evidence": [
+      "5,300",
+      "2,000",
+      "England",
+      "flu cases",
+      "hospital"
+     ],
+     "keywords": [
+      "flu season",
+      "public health",
+      "vaccination",
+      "healthcare system",
+      "prevention measures"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Flu cases in hospital ease but numbers remain high",
+     "url": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 24 Dec 2026 12:08:05 GMT",
+     "collected_at": "2026-12-25 11:17"
+    },
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "Sharon Osbourne圣诞捐赠",
+     "summary_zh": "报道了Sharon Osbourne在圣诞前夕在新街车站为数百人提供免费晚餐，展现了慈善行为对社区生活质量的积极影响。",
+     "angles": [
+      "慈善行为能够改善社区成员的生活质量",
+      "社会名人的慈善活动能够激励更多人参与公益"
+     ],
+     "evidence": [
+      "300",
+      "free Christmas eve meal",
+      "Birmingham",
+      "New Street Station",
+      "Sharon Osbourne"
+     ],
+     "keywords": [
+      "charity",
+      "community",
+      "social impact",
+      "public figure",
+      "quality of life"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Sharon Osbourne donation feeds hundreds at Christmas meal",
+     "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 24 Dec 2026 17:40:07 GMT",
+     "collected_at": "2026-12-25 11:17"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "加拿大网络攻击警告后现金需求激增",
+     "summary_zh": "报道了加拿大在收到网络攻击警告后，民众对现金的需求激增，反映了科技依赖与日常生活中的风险。",
+     "angles": [
+      "科技发展带来便利的同时也增加了风险",
+      "公众对网络安全意识的提高对于应对科技风险至关重要"
+     ],
+     "evidence": [
+      "cyber-attack warning",
+      "cash withdrawal",
+      "Ottawa",
+      "online banking",
+      "Canada"
+     ],
+     "keywords": [
+      "technology",
+      "cybersecurity",
+      "daily life",
+      "risk management",
+      "public awareness"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Demand for cash jumps in Canada after cyber-attack warning",
+     "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 24 Dec 2026 19:16:27 GMT",
+     "collected_at": "2026-12-25 11:17"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "剑桥大学校长否认对学生不当行为",
+     "summary_zh": "报道了剑桥大学校长否认了大学对其不当行为的调查结果，引发了关于教育环境中师生关系的讨论。",
+     "angles": [
+      "教育环境中师生关系的重要性",
+      "大学管理层在处理师生关系问题上的责任"
+     ],
+     "evidence": [
+      "Cambridge",
+      "university investigation",
+      "inappropriate staff-student relationships",
+      "Lord Chris Smith"
+     ],
+     "keywords": [
+      "education",
+      "student-teacher relationship",
+      "university administration",
+      "ethics",
+      "accountability"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Cambridge chancellor denies misconduct towards students after university investigation",
+     "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 19 Dec 2026 14:49:15 GMT",
+     "collected_at": "2026-12-25 11:17"
+    }
+   ]
+  },
   {
    "date": "2026-12-24",
    "generated_at": "2026-12-24T11:34:58+08:00",
