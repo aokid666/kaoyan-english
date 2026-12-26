@@ -1,7 +1,154 @@
 {
  "version": 1,
- "updated": "2026-12-25T11:17:42+08:00",
+ "updated": "2026-12-26T11:15:00+08:00",
  "days": [
+  {
+   "date": "2026-12-26",
+   "generated_at": "2026-12-26T11:15:00+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "科技之光",
+     "summary_zh": "英国国王在圣诞广播中强调科技不应掩盖人性之光。",
+     "angles": [
+      "因为科技发展迅速，所以我们需要警惕其负面影响"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "technology",
+      "humanity",
+      "rapid advancement",
+      "warning"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+     "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 25 Dec 2026 15:33:54 GMT",
+     "collected_at": "2026-12-26 11:15"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "阿尔茨海默症研究",
+     "summary_zh": "哈里·维萨尔的妻子呼吁建立美国阿尔茨海默症登记册。",
+     "angles": [
+      "因为阿尔茨海默症研究需要更多数据，所以建立登记册至关重要"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "dementia",
+      "research",
+      "registry",
+      "data collection"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "Bruce Willis' wife calls for US dementia registry",
+     "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 25 Dec 2026 21:01:04 GMT",
+     "collected_at": "2026-12-26 11:15"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "冷水中游泳的挑战",
+     "summary_zh": "冰泳运动员在成为母亲后重新找回对寒冷的耐受性。",
+     "angles": [
+      "因为母亲的角色改变了她的生活方式，所以她重新适应了挑战"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "cold water swimming",
+      "career change",
+      "tolerance",
+      "motherhood"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "The ice swimmer who lost her tolerance to cold... and then found it again",
+     "url": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 26 Dec 2026 00:00:55 GMT",
+     "collected_at": "2026-12-26 11:15"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "人工智能与癌症治疗",
+     "summary_zh": "报道了国王在圣诞广播中对人工智能快速发展的警告。",
+     "angles": [
+      "因为人工智能的快速发展可能带来未知的风险，所以我们需要谨慎对待"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "AI",
+      "rapid development",
+      "warning",
+      "healthcare"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "The Papers: 'The King and AI' and 'Cancer waiting time target missed'",
+     "url": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 25 Dec 2026 23:50:51 GMT",
+     "collected_at": "2026-12-26 11:15"
+    },
+    {
+     "topic": "就业与能力发展",
+     "title_zh": "配音演员与人工智能",
+     "summary_zh": "德国配音演员担心被人工智能取代。",
+     "angles": [
+      "因为人工智能的发展可能会改变配音行业，所以配音演员需要提升自己的技能"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "voice actors",
+      "AI",
+      "replacement",
+      "skill development"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "German voice actors fear being dubbed out of existence by AI",
+     "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 26 Dec 2026 00:15:05 GMT",
+     "collected_at": "2026-12-26 11:15"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "青少年屏幕时间管理",
+     "summary_zh": "Meta在美国推出针对青少年的屏幕时间管理措施。",
+     "angles": [
+      "因为青少年过度使用屏幕可能影响他们的学习和健康，所以需要限制屏幕时间"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "teenagers",
+      "screen time",
+      "management",
+      "health impact"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC 教育",
+     "source_title": "Meta launches changes for teens in US following $18bn settlement",
+     "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 16 Dec 2026 13:31:55 GMT",
+     "collected_at": "2026-12-26 11:15"
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "generated_at": "2026-12-25T11:17:42+08:00",
