@@ -1,7 +1,171 @@
 {
  "version": 1,
- "updated": "2026-12-26T11:15:00+08:00",
+ "updated": "2026-12-27T10:43:52+08:00",
  "days": [
+  {
+   "date": "2026-12-27",
+   "generated_at": "2026-12-27T10:43:52+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "文化与社会参与",
+     "title_zh": "圣诞期间英国电视观看量下降",
+     "summary_zh": "英国圣诞期间，尽管《哈利·波特》系列电影在电视上播放吸引了270万人观看，但整体电视观看量较往年有所下降。",
+     "angles": [
+      "因为圣诞期间人们观看电影，所以电视观看量下降",
+      "前提是圣诞期间人们寻找新的娱乐方式"
+     ],
+     "evidence": [
+      "270万人",
+      "圣诞期间"
+     ],
+     "keywords": [
+      "Christmas",
+      "TV viewing",
+      "entertainment",
+      "Harry Potter",
+      "audience"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
+     "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 26 Dec 2026 16:34:51 GMT",
+     "collected_at": "2026-12-27 10:43"
+    },
+    {
+     "topic": "文化与社会参与",
+     "title_zh": "韩国料理在全球走红但国内面临挑战",
+     "summary_zh": "韩国独特的饮食文化在全球范围内受到欢迎，但在国内却面临着传承和发展的挑战。",
+     "angles": [
+      "因为全球化导致韩国料理受欢迎，所以国内面临传承挑战",
+      "前提是韩国料理需要适应国内外市场"
+     ],
+     "evidence": [
+      "全球走红",
+      "饮食文化"
+     ],
+     "keywords": [
+      "Korean cuisine",
+      "global popularity",
+      "cultural heritage",
+      "market adaptation"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Korean food is having a global moment - but is struggling at home",
+     "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 26 Dec 2026 23:05:52 GMT",
+     "collected_at": "2026-12-27 10:43"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "尼日利亚人在经济困境中享受节日",
+     "summary_zh": "尼日利亚人在经济困难时期仍然找到方式享受长达一个月的节日季节，而不必花费超出他们负担的能力。",
+     "angles": [
+      "因为尼日利亚人乐观积极，所以能在困境中享受生活",
+      "前提是尼日利亚人具有创新和适应能力"
+     ],
+     "evidence": [
+      "一个月的节日季节",
+      "经济困境"
+     ],
+     "keywords": [
+      "Nigeria",
+      "celebration",
+      "economic hardship",
+      "resilience",
+      "creativity"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+     "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 27 Dec 2026 00:03:03 GMT",
+     "collected_at": "2026-12-27 10:43"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "养老金预测令人震惊，开始储蓄从不晚",
+     "summary_zh": "一位女士的养老金预测显示她每年的养老金仅为83英镑，这提醒人们开始储蓄永远不会太晚。",
+     "angles": [
+      "因为养老金预测显示收入低，所以需要开始储蓄",
+      "前提是人们需要为退休生活做好准备"
+     ],
+     "evidence": [
+      "83英镑",
+      "养老金预测"
+     ],
+     "keywords": [
+      "pension",
+      "savings",
+      "retirement",
+      "financial planning",
+      "early start"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+     "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 17 Dec 2026 12:02:26 GMT",
+     "collected_at": "2026-12-27 10:43"
+    },
+    {
+     "topic": "就业与能力发展",
+     "title_zh": "彩票中奖者分享他的故事",
+     "summary_zh": "一位油漆工在第二次尝试购买国家彩票时赢得了100万英镑，分享了他的中奖经历。",
+     "angles": [
+      "因为中奖者坚持尝试，所以最终中奖",
+      "前提是人们应该保持乐观和坚持"
+     ],
+     "evidence": [
+      "100万英镑",
+      "第二次尝试"
+     ],
+     "keywords": [
+      "lottery winner",
+      "success story",
+      "perseverance",
+      "optimism",
+      "chance"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Lottery winner 'believed I'd be a millionaire by 21'",
+     "url": "https://www.bbc.co.uk/news/articles/cqdeeyj8lrn8o?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 21 Dec 2026 15:07:19 GMT",
+     "collected_at": "2026-12-27 10:43"
+    },
+    {
+     "topic": "待分类",
+     "title_zh": "剑桥大学校长否认对学生的不当行为",
+     "summary_zh": "剑桥大学对一名劳工党贵族的“不当师生关系”进行了调查，但校长否认了不当行为。",
+     "angles": [
+      "因为大学对不当行为进行调查，所以校长否认了指控",
+      "前提是大学需要维护良好的教育环境"
+     ],
+     "evidence": [
+      "不当师生关系",
+      "大学调查"
+     ],
+     "keywords": [
+      "Cambridge University",
+      "misconduct",
+      "investigation",
+      "education environment",
+      "trust"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC 教育",
+     "source_title": "Cambridge chancellor denies misconduct towards students after university investigation",
+     "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 19 Dec 2026 14:49:15 GMT",
+     "collected_at": "2026-12-27 10:43"
+    }
+   ]
+  },
   {
    "date": "2026-12-26",
    "generated_at": "2026-12-26T11:15:00+08:00",
