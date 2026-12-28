@@ -1,7 +1,148 @@
 {
  "version": 1,
- "updated": "2026-12-27T10:43:52+08:00",
+ "updated": "2026-12-28T11:05:22+08:00",
  "days": [
+  {
+   "date": "2026-12-28",
+   "generated_at": "2026-12-28T11:05:22+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "英国铁路服务中断",
+     "summary_zh": "英国铁路部分线路因服务繁忙和中断而建议乘客不要出行。",
+     "angles": [
+      "因为铁路服务中断，所以乘客出行受阻；前提是铁路服务恢复正常，出行才会恢复"
+     ],
+     "evidence": [],
+     "keywords": [
+      "rail disruption",
+      "passenger travel",
+      "public service",
+      "quality of life"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+     "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 27 Dec 2026 19:16:26 GMT",
+     "collected_at": "2026-12-28 11:05"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "宇航员修复国际空间站故障",
+     "summary_zh": "宇航员完成了六小时的太空行走，以修复国际空间站上的故障泵。",
+     "angles": [
+      "因为故障泵需要修复，所以宇航员进行了太空行走；前提是修复成功，空间站运行将恢复正常"
+     ],
+     "evidence": [],
+     "keywords": [
+      "astronauts",
+      "spacewalk",
+      "ISS",
+      "faulty pump",
+      "technology"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+     "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 27 Dec 2026 19:07:14 GMT",
+     "collected_at": "2026-12-28 11:05"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "新加坡对英伟达芯片丑闻进行调查",
+     "summary_zh": "新加坡成为首个对英伟达芯片丑闻进行调查并对其罚款的国家。",
+     "angles": [
+      "因为芯片丑闻，所以新加坡进行调查并罚款；前提是调查结果明确，将影响全球芯片市场"
+     ],
+     "evidence": [],
+     "keywords": [
+      "Nvidia",
+      "chip scandal",
+      "Singapore",
+      "investigation",
+      "penalty"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 28 Dec 2026 02:47:31 GMT",
+     "collected_at": "2026-12-28 11:05"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "喜马拉雅山地区雪雨增多引发灾害风险",
+     "summary_zh": "喜马拉雅山地区雪雨增多，导致雪崩和山体滑坡风险上升，已有至少12人死亡。",
+     "angles": [
+      "因为气候变化，所以喜马拉雅山地区雪雨增多；前提是采取措施，减少灾害风险"
+     ],
+     "evidence": [],
+     "keywords": [
+      "Himalayas",
+      "snowfall",
+      "rain",
+      "avalanches",
+      "landslides",
+      "climate change"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+     "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 27 Dec 2026 22:37:54 GMT",
+     "collected_at": "2026-12-28 11:05"
+    },
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "特朗普计划禁止向索马里汇款",
+     "summary_zh": "美国总统特朗普表示计划签署行政命令，禁止向索马里汇款。",
+     "angles": [
+      "因为索马里安全问题，所以特朗普计划禁止汇款；前提是汇款禁令实施，将影响索马里经济"
+     ],
+     "evidence": [],
+     "keywords": [
+      "Trump",
+      "remittances",
+      "Somalia",
+      "economic impact",
+      "public service"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "Trump says he plans to ban US cash transfers to Somalia",
+     "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 27 Dec 2026 21:44:15 GMT",
+     "collected_at": "2026-12-28 11:05"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "剑桥大学校长否认对学生不当行为",
+     "summary_zh": "剑桥大学校长否认了大学对其进行的关于不当师生关系的调查。",
+     "angles": [
+      "因为存在不当师生关系，所以大学进行调查；前提是调查结果明确，将影响大学声誉"
+     ],
+     "evidence": [],
+     "keywords": [
+      "Cambridge University",
+      "misconduct",
+      "staff-student relationships",
+      "university reputation",
+      "education"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC 教育",
+     "source_title": "Cambridge chancellor denies misconduct towards students after university investigation",
+     "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 19 Dec 2026 14:49:15 GMT",
+     "collected_at": "2026-12-28 11:05"
+    }
+   ]
+  },
   {
    "date": "2026-12-27",
    "generated_at": "2026-12-27T10:43:52+08:00",
