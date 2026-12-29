@@ -1,7 +1,161 @@
 {
  "version": 1,
- "updated": "2026-12-28T11:05:22+08:00",
+ "updated": "2026-12-29T12:48:32+08:00",
  "days": [
+  {
+   "date": "2026-12-29",
+   "generated_at": "2026-12-29T12:48:32+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "教育改革挑战",
+     "summary_zh": "英国特殊教育需求改革实施不均，语言治疗师短缺可能破坏计划。",
+     "angles": [
+      "因为缺乏专业支持，所以教育改革效果受限。",
+      "前提是增加资源投入，否则改革难以成功。"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "education reform",
+      "special educational needs",
+      "shortage",
+      "language therapy"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Special educational needs reform rollout 'patchy', minister says",
+     "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 29 Dec 2026 03:11:34 GMT",
+     "collected_at": "2026-12-29 12:48"
+    },
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "年末心脏攻击风险",
+     "summary_zh": "NHS警告节假日心脏攻击风险增加，并提供了警示信号。",
+     "angles": [
+      "因为节假日压力增大，所以心脏攻击风险上升。",
+      "前提是了解警示信号，可以提前预防。"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "NHS",
+      "holiday",
+      "heart attack",
+      "risk",
+      "prevention"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Be vigilant for end-of-year heart attack spike, NHS warns",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 29 Dec 2026 03:21:17 GMT",
+     "collected_at": "2026-12-29 12:48"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "农村临终关怀不足",
+     "summary_zh": "农村地区缺乏临终关怀，导致患者家属无法陪伴。",
+     "angles": [
+      "因为农村医疗资源不足，所以患者家属面临困境。",
+      "前提是改善农村医疗服务，可以提高生活质量。"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "rural healthcare",
+      "end-of-life care",
+      "quality of life",
+      "resource shortage"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Man accused of teen's murder appears in court",
+     "url": "https://www.bbc.co.uk/news/articles/c94gg365ge5eo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 28 Dec 2026 12:02:11 GMT",
+     "collected_at": "2026-12-29 12:48"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "未来科技展望",
+     "summary_zh": "2027年值得关注的新科技产品，包括VR眼镜和大型电视。",
+     "angles": [
+      "因为科技发展迅速，所以新产品不断涌现。",
+      "前提是关注科技趋势，可以预见未来生活。"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "technology",
+      "gadgets",
+      "future",
+      "innovation"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+     "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 29 Dec 2026 01:44:59 GMT",
+     "collected_at": "2026-12-29 12:48"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "社交媒体监管",
+     "summary_zh": "TikTok因涉嫌成瘾性特征被罚款，并要求停止相关功能。",
+     "angles": [
+      "因为过度使用社交媒体，所以成瘾性成为问题。",
+      "前提是加强监管，可以保护用户健康。"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "social media",
+      "addiction",
+      "regulation",
+      "user protection"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+     "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 17 Dec 2026 14:03:48 GMT",
+     "collected_at": "2026-12-29 12:48"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "青少年社交媒体使用",
+     "summary_zh": "Meta针对美国青少年推出新措施，包括屏幕休息和父母控制。",
+     "angles": [
+      "因为青少年易受影响，所以需要保护措施。",
+      "前提是家长和平台共同努力，可以促进青少年健康成长。"
+     ],
+     "evidence": [
+      "BBC News"
+     ],
+     "keywords": [
+      "teenagers",
+      "social media use",
+      "parental control",
+      "healthy growth"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Meta launches changes for teens in US following $18bn settlement",
+     "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 16 Dec 2026 13:31:55 GMT",
+     "collected_at": "2026-12-29 12:48"
+    }
+   ]
+  },
   {
    "date": "2026-12-28",
    "generated_at": "2026-12-28T11:05:22+08:00",
