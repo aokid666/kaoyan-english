@@ -1,7 +1,172 @@
 {
  "version": 1,
- "updated": "2026-12-29T12:48:32+08:00",
+ "updated": "2026-12-30T11:38:19+08:00",
  "days": [
+  {
+   "date": "2026-12-30",
+   "generated_at": "2026-12-30T11:38:19+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "AI代码被盗事件",
+     "summary_zh": "谷歌公司的高端AI代码在圣诞节期间被盗，这增加了与新兴AI系统相关的网络攻击浪潮。",
+     "angles": [
+      "因为AI技术的快速发展，网络安全问题日益突出。",
+      "前提是加强网络安全措施，才能有效防止类似事件发生。"
+     ],
+     "evidence": [
+      "圣诞节",
+      "高端AI代码",
+      "网络攻击"
+     ],
+     "keywords": [
+      "AI technology",
+      "cybersecurity",
+      "data breach",
+      "network attack"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Google says cutting-edge AI code stolen in Christmas hack",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 30 Dec 2026 03:24:29 GMT",
+     "collected_at": "2026-12-30 11:38"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "海外生活体验",
+     "summary_zh": "年轻人选择在国外开始新生活，我们回顾了他们的经历，并询问他们是否会搬家。",
+     "angles": [
+      "因为海外生活可以提供独特的成长机会，所以年轻人愿意尝试。",
+      "前提是良好的适应能力和跨文化交流能力，海外生活才能成功。"
+     ],
+     "evidence": [
+      "年轻人",
+      "海外生活",
+      "成长机会"
+     ],
+     "keywords": [
+      "international living",
+      "personal growth",
+      "cross-cultural communication",
+      "adaptability"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "They left the UK for a better life abroad – how did it work out?",
+     "url": "https://www.bbc.co.uk/news/articles/c3vg2d0d59pwo?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 29 Dec 2026 06:43:38 GMT",
+     "collected_at": "2026-12-30 11:38"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "童年经历与人生选择",
+     "summary_zh": "志愿者在审判中借鉴了他们成长过程中的经验，从离婚到战争。",
+     "angles": [
+      "因为童年经历对个人成长有着深远的影响，所以这些经验在审判中变得重要。",
+      "前提是个人经历丰富，才能更好地理解他人。"
+     ],
+     "evidence": [
+      "童年经历",
+      "个人成长",
+      "审判"
+     ],
+     "keywords": [
+      "childhood experiences",
+      "personal development",
+      "judgment",
+      "empathy"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "How my childhood inspired me to become a magistrate",
+     "url": "https://www.bbc.co.uk/news/articles/cmx27q23v55eo?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 29 Dec 2026 06:18:36 GMT",
+     "collected_at": "2026-12-30 11:38"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "年轻佛教领袖的崛起",
+     "summary_zh": "11岁的孩子被达赖喇嘛公开认定为博格德世系中的最新成员。",
+     "angles": [
+      "因为年轻佛教领袖的崛起，佛教传统得到了新的活力。",
+      "前提是年轻一代对佛教的认同和参与。"
+     ],
+     "evidence": [
+      "年轻佛教领袖",
+      "佛教传统",
+      "博格德世系"
+     ],
+     "keywords": [
+      "young Buddhist leader",
+      "traditional Buddhism",
+      "generation",
+      "participation"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 30 Dec 2026 02:07:07 GMT",
+     "collected_at": "2026-12-30 11:38"
+    },
+    {
+     "topic": "就业与能力发展",
+     "title_zh": "零售商面临破产风险",
+     "summary_zh": "折扣零售商Poundstretcher可能面临破产，债权人给予其10天的喘息时间。",
+     "angles": [
+      "因为市场竞争激烈，零售商面临巨大压力。",
+      "前提是找到新的买家或改善经营策略，零售商才能度过难关。"
+     ],
+     "evidence": [
+      "零售商",
+      "破产风险",
+      "市场竞争"
+     ],
+     "keywords": [
+      "retail industry",
+      "bankruptcy risk",
+      "market competition",
+      "business strategy"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
+     "url": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 29 Dec 2026 13:57:24 GMT",
+     "collected_at": "2026-12-30 11:38"
+    },
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "特殊教育需求改革",
+     "summary_zh": "教育部长表示，特殊教育需求改革实施不均衡，因为言语和语言治疗师短缺可能会破坏计划。",
+     "angles": [
+      "因为特殊教育需求改革的重要性，所以必须解决资源分配不均的问题。",
+      "前提是增加资源投入，特殊教育才能得到充分发展。"
+     ],
+     "evidence": [
+      "特殊教育需求改革",
+      "言语和语言治疗师",
+      "资源分配"
+     ],
+     "keywords": [
+      "special educational needs",
+      "resource allocation",
+      "speech therapy",
+      "reform"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Special educational needs reform rollout 'patchy', minister says",
+     "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 29 Dec 2026 03:11:34 GMT",
+     "collected_at": "2026-12-30 11:38"
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "generated_at": "2026-12-29T12:48:32+08:00",
