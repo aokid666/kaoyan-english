@@ -1,7 +1,180 @@
 {
  "version": 1,
- "updated": "2026-12-30T11:38:19+08:00",
+ "updated": "2026-12-31T11:48:28+08:00",
  "days": [
+  {
+   "date": "2026-12-31",
+   "generated_at": "2026-12-31T11:48:28+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "网络安全的母亲获得荣誉",
+     "summary_zh": "三位母亲因推动网络安全变化而获得MBE荣誉，强调了对儿童网络安全的重要性。",
+     "angles": [
+      "因为网络安全对儿童至关重要，所以这些母亲的努力值得认可。",
+      "前提是网络安全问题日益严重，这些母亲的行动提供了积极的解决方案。"
+     ],
+     "evidence": [
+      "MBEs",
+      "Ruth Moss",
+      "Lorin LaFave Gordon",
+      "Kim Campbell",
+      "children's online safety"
+     ],
+     "keywords": [
+      "online safety",
+      "MBE",
+      "children",
+      "efforts",
+      "recognition"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "Mums who pushed for online safety changes get New Year Honours",
+     "url": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 30 Dec 2026 22:32:39 GMT",
+     "collected_at": "2026-12-31 11:48"
+    },
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "英国能源危机",
+     "summary_zh": "英国面临能源成本上升和停电风险，引发对能源安全系统的担忧。",
+     "angles": [
+      "因为能源成本上升，所以英国面临停电风险。",
+      "前提是能源系统成本增加，需要寻找可持续的解决方案。"
+     ],
+     "evidence": [
+      "energy costs",
+      "blackouts",
+      "energy security",
+      "increasing cost"
+     ],
+     "keywords": [
+      "energy crisis",
+      "blackouts",
+      "energy security",
+      "sustainable solutions"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+     "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 31 Dec 2026 00:07:05 GMT",
+     "collected_at": "2026-12-31 11:48"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "从“恐怖”房屋中获救的狗找到温暖的家",
+     "summary_zh": "83只狗中的一只从“恐怖”房屋中获救，并在Bawtry重逢，展示了动物福利的重要性。",
+     "angles": [
+      "因为动物福利是一个重要议题，所以这些狗的故事值得关注。",
+      "前提是动物福利问题日益受到关注，这些狗的案例提供了积极的社会影响。"
+     ],
+     "evidence": [
+      "83 dogs",
+      "Tickhill",
+      "Bawtry",
+      "animal welfare"
+     ],
+     "keywords": [
+      "animal rescue",
+      "animal welfare",
+      "reunion",
+      "social impact"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "The dogs that survived a house of 'horror' and found loving homes",
+     "url": "https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 31 Dec 2026 00:03:27 GMT",
+     "collected_at": "2026-12-31 11:48"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "英格兰最长海岸步道面临改道",
+     "summary_zh": "由于自然力量，世界最长的海岸步道不得不向内陆迁移，突显了环境变化的影响。",
+     "angles": [
+      "因为环境变化，所以海岸步道需要改道。",
+      "前提是环境变化对人类活动有重大影响，需要采取适应性措施。"
+     ],
+     "evidence": [
+      "England",
+      "coastal path",
+      "rerouting",
+      "environmental forces"
+     ],
+     "keywords": [
+      "environmental change",
+      "coastal path",
+      "rerouting",
+      "adaptive measures"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "England's record-breaking coastal path facing rerouting in battle with sea",
+     "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 31 Dec 2026 00:10:50 GMT",
+     "collected_at": "2026-12-31 11:48"
+    },
+    {
+     "topic": "环境与健康生活",
+     "title_zh": "食物如何提升我们的情绪？",
+     "summary_zh": "探讨了食物与心理健康之间的联系，提出正确食物可能有助于改善情绪。",
+     "angles": [
+      "因为食物与心理健康有密切联系，所以正确饮食对情绪有益。",
+      "前提是心理健康是一个重要议题，饮食可以作为改善情绪的一种方式。"
+     ],
+     "evidence": [
+      "food",
+      "mental health",
+      "deep connection",
+      "mental well-being"
+     ],
+     "keywords": [
+      "food and mood",
+      "mental health",
+      "diet",
+      "well-being"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "Can the food we eat boost our mood?",
+     "url": "https://www.bbc.co.uk/news/articles/cwddd7l337pqo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 31 Dec 2026 01:18:06 GMT",
+     "collected_at": "2026-12-31 11:48"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "蒙特利尔画廊使用“Tinder”连接收藏家和艺术家",
+     "summary_zh": "蒙特利尔画廊利用“Tinder”风格的应用程序来促进艺术交易，使艺术更易于接触。",
+     "angles": [
+      "因为科技使艺术更易于接触，所以这种新方法值得探索。",
+      "前提是艺术市场需要创新，这种应用程序提供了新的可能性。"
+     ],
+     "evidence": [
+      "Montreal gallery",
+      "swipes",
+      "art transactions",
+      "accessibility"
+     ],
+     "keywords": [
+      "technology in art",
+      "art market",
+      "innovation",
+      "accessibility"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists",
+     "url": "https://www.bbc.co.uk/news/videos/crpddqddle68o?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 31 Dec 2026 01:42:07 GMT",
+     "collected_at": "2026-12-31 11:48"
+    }
+   ]
+  },
   {
    "date": "2026-12-30",
    "generated_at": "2026-12-30T11:38:19+08:00",
