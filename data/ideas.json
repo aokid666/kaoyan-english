@@ -1,7 +1,164 @@
 {
  "version": 1,
- "updated": "2026-12-31T11:48:28+08:00",
+ "updated": "2027-01-01T11:55:14+08:00",
  "days": [
+  {
+   "date": "2027-01-01",
+   "generated_at": "2027-01-01T11:55:14+08:00",
+   "ai": true,
+   "model": "glm-4-flash",
+   "count": 6,
+   "items": [
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "能源账单上涨",
+     "summary_zh": "由于新的价格上限生效，数百万家庭的能源账单将上升26%，但超过2000万户家庭将获得一次性100英镑的支付。",
+     "angles": [
+      "因为能源价格上涨，所以家庭预算受到压力",
+      "前提是政府采取措施减轻家庭负担，否则生活质量将下降"
+     ],
+     "evidence": [
+      "26%",
+      "20 million households",
+      "one-off £100 payment"
+     ],
+     "keywords": [
+      "energy bills",
+      "price cap",
+      "household budget",
+      "quality of life"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Energy bills rise for millions as new price cap kicks in",
+     "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 01 Jan 2027 00:03:35 GMT",
+     "collected_at": "2027-01-01 11:55"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "吸烟禁令实施",
+     "summary_zh": "英国开始实施对18岁以下人群的终身吸烟禁令，政府旨在培养非吸烟一代。",
+     "angles": [
+      "因为吸烟有害健康，所以限制青少年吸烟是必要的",
+      "前提是有效的戒烟支持措施必须到位，以帮助吸烟者戒烟"
+     ],
+     "evidence": [
+      "18岁以下",
+      "非吸烟一代"
+     ],
+     "keywords": [
+      "smoking ban",
+      "youth",
+      "public health",
+      "non-smokers"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC News",
+     "source_title": "Lifelong smoking ban for under-18s starts in UK",
+     "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 01 Jan 2027 00:03:29 GMT",
+     "collected_at": "2027-01-01 11:55"
+    },
+    {
+     "topic": "科技与日常使用",
+     "title_zh": "取消订阅简化流程",
+     "summary_zh": "企业必须警告客户何时续订付款，并给予他们时间决定是否终止合同。",
+     "angles": [
+      "因为简化取消订阅流程，所以消费者权益得到保护",
+      "前提是消费者应了解自己的权利并积极维护"
+     ],
+     "evidence": [],
+     "keywords": [
+      "subscription",
+      "consumer rights",
+      "cancellation process",
+      "customer service"
+     ],
+     "essay_type": "小作文",
+     "source": "BBC News",
+     "source_title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+     "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 01 Jan 2027 00:15:13 GMT",
+     "collected_at": "2027-01-01 11:55"
+    },
+    {
+     "topic": "文化与社会参与",
+     "title_zh": "网络安全改革",
+     "summary_zh": "推动在线安全改革的母亲们获得新年荣誉，以表彰她们为儿童网络安全所做的贡献。",
+     "angles": [
+      "因为网络安全问题日益严重，所以改革措施至关重要",
+      "前提是公众应提高网络安全意识并积极参与"
+     ],
+     "evidence": [
+      "New Year Honours",
+      "children's online safety"
+     ],
+     "keywords": [
+      "online safety",
+      "reform",
+      "public awareness",
+      "social participation"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Mums who pushed for online safety changes get New Year Honours",
+     "url": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 30 Dec 2026 22:32:39 GMT",
+     "collected_at": "2027-01-01 11:55"
+    },
+    {
+     "topic": "公共服务与生活质量",
+     "title_zh": "特殊教育需求改革",
+     "summary_zh": "教育部长表示，特殊教育需求改革实施情况参差不齐，因为言语和语言治疗师短缺。",
+     "angles": [
+      "因为特殊教育需求改革实施不均，所以特殊儿童的教育权益受到威胁",
+      "前提是政府应增加资源投入，以改善特殊教育质量"
+     ],
+     "evidence": [
+      "speech and language therapists",
+      "shortage"
+     ],
+     "keywords": [
+      "special educational needs",
+      "reform",
+      "education quality",
+      "government investment"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Special educational needs reform rollout 'patchy', minister says",
+     "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 29 Dec 2026 03:11:34 GMT",
+     "collected_at": "2027-01-01 11:55"
+    },
+    {
+     "topic": "个人成长与学习",
+     "title_zh": "大学不当行为调查",
+     "summary_zh": "剑桥大学校长否认对学生的不当行为，大学调查了劳工贵族克里斯·史密斯的不当师生关系。",
+     "angles": [
+      "因为不当师生关系可能损害学生利益，所以大学应严肃对待此类指控",
+      "前提是大学应建立有效的监督机制，以防止此类事件发生"
+     ],
+     "evidence": [
+      "inappropriate staff-student relationships",
+      "university investigation"
+     ],
+     "keywords": [
+      "university",
+      "misconduct",
+      "student interests",
+      "supervision"
+     ],
+     "essay_type": "大作文",
+     "source": "BBC 教育",
+     "source_title": "Cambridge chancellor denies misconduct towards students after university investigation",
+     "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 19 Dec 2026 14:49:15 GMT",
+     "collected_at": "2027-01-01 11:55"
+    }
+   ]
+  },
   {
    "date": "2026-12-31",
    "generated_at": "2026-12-31T11:48:28+08:00",
